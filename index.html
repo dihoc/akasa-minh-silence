@@ -167,13 +167,90 @@ footer a:hover{color:var(--gold2)}
 .foot-brand span{color:var(--gold)}
 @media(max-width:760px){.topbar-in{padding:8px 16px 6px;gap:2px 10px}.brand{font-size:15px;letter-spacing:.12em;padding:6px 0;min-height:38px}.brand span{letter-spacing:.2em}.menu-btn{min-height:38px;padding:7px 14px}.langs{display:grid;grid-template-columns:repeat(4,1fr);width:100%}.langs button{min-height:34px;padding:5px 2px;font-size:12px;text-align:center}.page-head{padding-top:172px}.hero-in{padding:162px 20px 44px}.hero h1{font-size:clamp(60px,16.5vw,84px)}.hero-line{letter-spacing:.22em;line-height:1.9}.hero-sub{font-size:16.5px}.btn{padding:14px 22px}.cards{gap:44px}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.card img{transition:none}}
+
+/* Council round 1 refinements */
+:root{--font-display:"Cormorant Garamond","Playfair Display","Songti SC","STSong","Noto Serif SC","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Apple SD Gothic Neo","Noto Serif KR",Georgia,serif;--font-body:"Be Vietnam Pro","PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans","Yu Gothic","Noto Sans JP","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.topbar-in{flex-wrap:nowrap}
+.lang-wrap{position:relative;margin-left:6px;flex:none}
+.lang-btn{min-height:44px;padding:9px 14px;border:1px solid var(--line);border-radius:2px;background:rgba(11,16,13,.55);color:var(--ink);font:inherit;font-size:12.5px;font-weight:600;letter-spacing:.06em;cursor:pointer;white-space:nowrap}
+.lang-btn:hover{color:var(--gold2);border-color:var(--gold)}
+.langs{position:absolute;right:0;top:calc(100% + 8px);z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:2px;width:248px;padding:8px;background:rgba(10,15,11,.97);border:1px solid rgba(194,161,92,.35);border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.langs[hidden]{display:none}
+.langs button{min-height:44px;padding:10px 12px;text-align:left;font-size:13.5px;border-bottom:0;border-radius:2px}
+.langs button[aria-pressed="true"]{background:rgba(194,161,92,.16);color:var(--gold2)}
+.menu-btn{min-height:44px}
+.hero-in{padding-top:132px;padding-bottom:42px;max-width:1240px}
+.hero-in::before{content:"";position:absolute;inset:96px auto 0 0;width:min(760px,92vw);background:linear-gradient(90deg,rgba(5,9,6,.72),rgba(5,9,6,.46) 58%,transparent),linear-gradient(0deg,rgba(5,9,6,.66),transparent 62%);filter:blur(2px);z-index:-1;pointer-events:none}
+.hero .kicker{color:#f2d79c;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.hero h1{font-size:clamp(64px,9.6vw,132px)}
+.identity-line{max-width:640px;margin:0 0 24px;color:#f4ead2;font-size:15.5px;font-weight:500;line-height:1.65;text-shadow:0 2px 14px rgba(0,0,0,.85)}
+.identity-line strong{color:var(--gold2);font-weight:600}
+.mode-btn{min-height:44px}
+.card .thumb{position:relative}
+.illustration-badge{position:absolute;left:14px;bottom:14px;z-index:2;padding:7px 12px;background:rgba(8,12,9,.82);border:1px solid rgba(226,192,126,.55);color:#f2d79c;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.card .meta{text-wrap:balance}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.strip div{min-width:0}
+.filter-count{color:var(--ink-dim);font-size:14.5px;margin:22px 0 0;min-height:24px}
+.cards.single{grid-template-columns:minmax(0,780px);justify-content:center}
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:44px}
+.service{border-top:2px solid var(--gold);padding-top:20px}
+.service h3{font-size:29px;margin-bottom:10px}
+.service p{color:var(--ink-dim);font-weight:300;line-height:1.7;margin:0}
+.award-source{display:inline-flex;align-items:center;min-height:44px;margin-left:14px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold2);text-decoration:none;border-bottom:1px solid rgba(194,161,92,.55);vertical-align:middle}
+.award-source:hover{color:#fff}
+.credit-line{font-size:12.5px;line-height:1.9;color:var(--ink-dim)}
+.credit-line a{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px}
+footer a{min-height:44px;align-items:center}
+.noscript-box{max-width:820px;margin:140px auto 60px;padding:28px;border:1px solid var(--line);line-height:1.8}
+.noscript-box a{display:inline-flex;min-height:44px;align-items:center;margin-right:18px}
+@media(max-width:1180px){nav.main a{padding:10px 7px;font-size:11.5px}.brand{font-size:17px}}
+@media(max-width:1020px){
+ .topbar-in{flex-wrap:wrap;padding:8px 16px}
+ .menu-btn{display:inline-flex;align-items:center;margin-left:auto}
+ .lang-wrap{margin-left:8px}
+ nav.main{order:3}
+ .page-head{padding-top:132px}
+ .hero-in{padding:118px 20px 34px}
+ .services-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+ .brand{font-size:14px;letter-spacing:.1em;min-height:44px}
+ .menu-btn,.lang-btn{min-height:44px;padding:8px 12px;font-size:11.5px}
+ .langs{width:min(248px,calc(100vw - 32px))}
+ .page-head{padding-top:124px}
+ .hero{min-height:100svh}
+ .hero-in{padding:104px 20px 26px}
+ .hero-in::before{inset:0;width:100%}
+ .hero h1{font-size:clamp(54px,15.5vw,72px)}
+ .hero-name{margin-bottom:14px}.hero h1 .thin{margin-top:14px}
+ .hero-line{margin-top:20px;font-size:11px}
+ .hero-sub{font-size:15.5px;line-height:1.58;margin:14px 0 16px}
+ .identity-line{font-size:14px;margin-bottom:18px}
+ .cta-row{gap:9px}.btn{min-height:48px;padding:12px 18px}
+ .hero-tools{margin-top:16px;gap:8px}.hint{width:100%;font-size:10px}
+ .strip{grid-template-columns:1fr 1fr;gap:20px}
+ .services-grid{grid-template-columns:1fr;gap:24px}
+ .award-source{margin-left:0}
+}
+@media(max-width:380px){.brand{font-size:12.5px}.menu-btn,.lang-btn{padding:8px 9px}.hero h1{font-size:52px}.btn{letter-spacing:.1em}}
+@media(max-height:700px) and (max-width:760px){.hero-in{padding-top:92px}.hero-sub{display:none}.identity-line{margin-bottom:14px}.hero-line{margin-top:14px}}
+
+@media(max-width:1020px){
+ .topbar-in{flex-wrap:nowrap;position:relative}
+ nav.main{position:absolute;top:calc(100% + 6px);left:16px;right:16px;width:auto;z-index:55}
+ .brand{flex:1 1 auto;min-width:0}
+}
+@media(max-width:760px){.brand{font-size:12.5px;letter-spacing:.05em}.brand span{letter-spacing:.14em}.menu-btn,.lang-btn{flex:none}}
+@media(max-width:380px){.brand{font-size:11px}.menu-btn,.lang-btn{font-size:10.5px;padding:8px 7px}}
+.hero-in::before{background:linear-gradient(90deg,rgba(5,9,6,.68),rgba(5,9,6,.4) 52%,transparent 88%),linear-gradient(0deg,rgba(5,9,6,.62),transparent 58%),linear-gradient(180deg,transparent,rgba(5,9,6,.34) 34%,transparent 72%);filter:none}
 </style>
 </head>
 <body>
 <header class="topbar">
   <div class="topbar-in">
     <a class="brand" href="#/home">AKASA MINH — <span>SILENCE</span></a>
-    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" data-i18n="menu">Menu</button>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav" data-i18n="menu">Menu</button>
     <nav class="main" id="main-nav" aria-label="Main">
       <a href="#/works" data-nav="works" data-i18n="nav_works">Works</a>
       <a href="#/profile" data-nav="profile" data-i18n="nav_profile">Profile</a>
@@ -183,7 +260,7 @@ footer a:hover{color:var(--gold2)}
       <a href="#/awards" data-nav="awards" data-i18n="nav_awards">Awards</a>
       <a href="#/contact" data-nav="contact" class="nav-contact" data-i18n="nav_contact">Contact</a>
     </nav>
-    <div class="langs" role="group" aria-label="Language">
+    <div class="lang-wrap"><button type="button" class="lang-btn" id="lang-btn" aria-expanded="false" aria-controls="lang-panel" aria-haspopup="true"><span id="lang-current">English</span> ▾</button><div class="langs" id="lang-panel" role="group" aria-label="Language" hidden>
       <button type="button" data-lang="vi" aria-pressed="false">Tiếng Việt</button>
       <button type="button" data-lang="en" aria-pressed="true">English</button>
       <button type="button" data-lang="zh" aria-pressed="false">中文</button>
@@ -192,7 +269,7 @@ footer a:hover{color:var(--gold2)}
       <button type="button" data-lang="fr" aria-pressed="false">Français</button>
       <button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
       <button type="button" data-lang="es" aria-pressed="false">Español</button>
-    </div>
+    </div></div>
   </div>
 </header>
 
@@ -205,9 +282,10 @@ footer a:hover{color:var(--gold2)}
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="hero-in">
       <p class="kicker" data-i18n="hero_kicker">Hanoi · Vietnam — Bamboo Architecture</p>
-      <h1><span class="hero-name">AKASA MINH</span>SILENCE<span class="thin">Architecture</span></h1>
+      <h1><span class="hero-name">AKASA MINH</span> SILENCE <span class="thin">Architecture</span></h1>
       <p class="hero-line" data-i18n="hero_tagline">Architecture of Silence · Bamboo · Light · Stillness</p>
-      <p class="hero-sub" data-i18n="hero_sub"></p>
+      <p class="hero-sub" data-i18n="hero_sub">Bamboo, daylight and silence. Award-winning cultural and sacred spaces built from the materials of the land.</p>
+      <p class="identity-line" data-i18n-html="identity_line"></p>
       <div class="cta-row">
         <a class="btn btn-solid" href="#/works" data-i18n="hero_cta_works">Explore the works</a>
         <a class="btn btn-ghost" href="#/contact" data-i18n="hero_cta_contact">International collaboration</a>
@@ -241,6 +319,17 @@ footer a:hover{color:var(--gold2)}
     <p class="lead reveal" data-i18n-html="about_p1" style="max-width:860px"></p>
     <p style="margin-top:28px"><a class="btn" href="#/profile" style="color:var(--dark-ink)" data-i18n="nav_profile">Profile</a></p>
   </div></section>
+  <section style="padding-top:10px"><div class="wrap">
+    <p class="kicker reveal" data-i18n="services_kicker"></p>
+    <h2 class="title reveal" data-i18n="services_title"></h2>
+    <p class="lead reveal" data-i18n="services_intro"></p>
+    <div class="services-grid">
+      <div class="service reveal"><h3 data-i18n="svc_culture_t"></h3><p data-i18n="svc_culture_d"></p></div>
+      <div class="service reveal"><h3 data-i18n="svc_spiritual_t"></h3><p data-i18n="svc_spiritual_d"></p></div>
+      <div class="service reveal"><h3 data-i18n="svc_housing_t"></h3><p data-i18n="svc_housing_d"></p></div>
+      <div class="service reveal"><h3 data-i18n="svc_commercial_t"></h3><p data-i18n="svc_commercial_d"></p></div>
+    </div>
+  </div></section>
   <section class="contact"><div class="wrap reveal">
     <p class="kicker" data-i18n="contact_kicker"></p>
     <h2 class="title" data-i18n="contact_title"></h2>
@@ -261,6 +350,7 @@ footer a:hover{color:var(--gold2)}
       <button type="button" data-filter="housing" aria-pressed="false" data-i18n="cat_housing">Housing</button>
       <button type="button" data-filter="commercial" aria-pressed="false" data-i18n="cat_commercial">Commercial</button>
     </div>
+    <p class="filter-count" id="filter-count" aria-live="polite"></p>
     <div class="cards" id="works-grid"></div>
   </div></section>
 </div>
@@ -362,11 +452,12 @@ footer a:hover{color:var(--gold2)}
     <p class="kicker" data-i18n="awards_kicker"></p>
     <h2 class="title" data-i18n="awards_title"></h2>
     <div class="timeline">
-      <div class="tl-row"><div class="tl-year">2016</div><p data-i18n-html="a1"></p></div>
-      <div class="tl-row"><div class="tl-year">2016</div><p data-i18n-html="a2"></p></div>
-      <div class="tl-row"><div class="tl-year">2017–18</div><p data-i18n-html="a3"></p></div>
-      <div class="tl-row"><div class="tl-year">2018–19</div><p data-i18n-html="a4"></p></div>
-      <div class="tl-row"><div class="tl-year">2023</div><p data-i18n-html="a5"></p></div>
+      <div class="tl-row"><div class="tl-year">2014</div><p><span data-i18n-html="a_designboom"></span><a class="award-source" href="https://www.designboom.com/architecture/hoang-minh-suburb-house-diplomat-hanoi-city-06-23-2014/" target="_blank" rel="noopener" data-i18n="award_source">Source</a></p></div>
+      <div class="tl-row"><div class="tl-year">2016</div><p><span data-i18n-html="a1"></span><a class="award-source" href="https://architectureprize.com/winners/2016.php" target="_blank" rel="noopener" data-i18n="award_source">Source</a></p></div>
+      <div class="tl-row"><div class="tl-year">2016</div><p><span data-i18n-html="a2"></span><a class="award-source" href="https://vietnamnet.vn/en/vn-bamboo-building-wins-american-prizes-E165841.html" target="_blank" rel="noopener" data-i18n="award_source">Source</a></p></div>
+      <div class="tl-row"><div class="tl-year">2017–18</div><p><span data-i18n-html="a3"></span><a class="award-source" href="https://design-encyclopedia.com/define/sound-of-empty-heart-bamboo-cultural-restaurant-platform?E=440890" target="_blank" rel="noopener" data-i18n="award_source">Source</a></p></div>
+      <div class="tl-row"><div class="tl-year">2018–19</div><p><span data-i18n-html="a4"></span><a class="award-source" href="https://www.ideassonline.org/public/pdf/FIBRAAward-ENG.pdf" target="_blank" rel="noopener" data-i18n="award_source">Source</a></p></div>
+      <div class="tl-row"><div class="tl-year">2023</div><p><span data-i18n-html="a5"></span><a class="award-source" href="https://viewer.joomag.com/sacred-places-summer-2024/0229274001722615055/p26" target="_blank" rel="noopener" data-i18n="award_source">Source</a></p></div>
     </div>
     <p class="note" data-i18n="awards_note"></p>
   </div></section>
@@ -385,14 +476,15 @@ footer a:hover{color:var(--gold2)}
       <button type="button" class="btn btn-ghost" id="copy-mail" data-i18n="copy_btn"></button>
     </div>
     <p class="copy-msg" id="copy-msg" role="status" aria-live="polite"></p>
-    <div class="domains-box">
-      <h3 data-i18n="footer_domains_t"></h3>
-      <p class="domains">silence-architecture.com<br>akasaminhsilence.com<br>silence.archi</p>
-      <p class="note" data-i18n="footer_domain_note"></p>
-    </div>
   </div></section>
 </div>
 </main>
+<noscript><style>.page{display:none!important}.topbar{position:static}</style>
+<div class="noscript-box"><h2>AKASA MINH — SILENCE Architecture</h2>
+<p>Akasa Minh — Akasha + Associates Architecture, Hanoi, Vietnam. SILENCE is the studio's design philosophy: native bamboo, natural light and spiritual stillness.</p>
+<p><a href="mailto:akasaminh@gmail.com">akasaminh@gmail.com</a><a href="https://akasaminh.com/en/akasa-minh-architect/">Studio profile</a></p>
+<p>Built works: Bamboo — Light of Empty Heart (Bamboo Sunyata), Muong Culture Museum · Sound of Empty Heart, West Lake, Hanoi · House for a Diplomat, Hanoi suburbs · Mother Temple — Moonlight Space, Luong Son.</p>
+</div></noscript>
 
 <footer>
   <div class="wrap foot-grid">
@@ -403,16 +495,11 @@ footer a:hover{color:var(--gold2)}
       <p><a href="mailto:akasaminh@gmail.com">akasaminh@gmail.com</a> · <span data-i18n="contact_loc"></span></p>
     </div>
     <div>
-      <h3 data-i18n="footer_sources_t">Sources</h3>
-      <ul>
-        <li><a href="https://akasaminh.com/en/akasa-minh-architect/" target="_blank" rel="noopener">akasaminh.com — Akasa Minh Architect</a></li>
-        <li><a href="https://www.archdaily.com/896604/bamboo-sunyata-akasha-plus-associates-architecture" target="_blank" rel="noopener">ArchDaily — Bamboo Sunyata</a></li>
-        <li><a href="https://www.archdaily.com/897229/bamboo-cultural-restaurant-platform-akasha-plus-associates-architecture" target="_blank" rel="noopener">ArchDaily — Sound of Empty Heart</a></li>
-        <li><a href="https://www.designboom.com/architecture/hoang-minh-suburb-house-diplomat-hanoi-city-06-23-2014/" target="_blank" rel="noopener">designboom — House for a Diplomat</a></li>
-      </ul>
-      <h3 style="margin-top:26px" data-i18n="footer_domains_t"></h3>
-      <p class="domains" style="font-size:14.5px">silence-architecture.com · akasaminhsilence.com · silence.archi</p>
-      <p data-i18n="footer_domain_note"></p>
+      <p class="credit-line"><span data-i18n="photo_credit"></span><br>
+      <a href="https://akasaminh.com/en/akasa-minh-architect/" target="_blank" rel="noopener">akasaminh.com</a> ·
+      <a href="https://www.archdaily.com/896604/bamboo-sunyata-akasha-plus-associates-architecture" target="_blank" rel="noopener">ArchDaily — Bamboo Sunyata</a> ·
+      <a href="https://www.archdaily.com/897229/bamboo-cultural-restaurant-platform-akasha-plus-associates-architecture" target="_blank" rel="noopener">ArchDaily — Sound of Empty Heart</a> ·
+      <a href="https://www.designboom.com/architecture/hoang-minh-suburb-house-diplomat-hanoi-city-06-23-2014/" target="_blank" rel="noopener">designboom</a></p>
     </div>
   </div>
 </footer>
@@ -434,10 +521,10 @@ p1_t:"Native bamboo",p1_d:"Bamboo culms are connected with the short bamboo peg 
 p2_t:"Natural light",p2_d:"A narrow skylight runs along the ridge of each roof, so sunlight falls through the bamboo lattice like light through a forest canopy. The building is lit, ventilated and cooled by the sky itself.",
 p3_t:"Spiritual stillness",p3_d:"Forms are drawn from the bamboo ladder and the fish trap — humble tools of Vietnamese life — raised to the scale of a hall. Inside, the noise of the city falls away. Architecture becomes an art of silence.",
 works_kicker:"Selected Works",works_title:"Four buildings, one material",works_intro:"A museum pavilion, a restaurant platform, a diplomat's house and a temple — each recognised beyond Vietnam's borders.",
-w1_meta:"2014–2015 · Hoa Binh, Vietnam · 350 m²",w1_desc:"Also known as Bamboo Sunyata, this pavilion for the Muong Culture Museum is a single sweeping shell of bamboo and thatch. A slot of daylight opens along its ridge; below, a stone platform holds the memory of Muong village life. Designed in 2014 and completed in 2015, it carried Vietnamese bamboo craft onto the world stage.",
+w1_meta:"2014–2015 · Hoa Binh, Vietnam",w1_desc:"Also known as Bamboo Sunyata, this pavilion for the Muong Culture Museum is a single sweeping shell of bamboo and thatch. A slot of daylight opens along its ridge; below, a stone platform holds the memory of Muong village life. Designed in 2014 and completed in 2015, it carried Vietnamese bamboo craft onto the world stage.",
 w1_award:"Silver Medal, Cultural Architecture — American Architecture Prize 2016 · Design for Community Award — American Bamboo Society 2016",
 cap_muong:"Bamboo Sunyata, Muong Culture Museum — photo: akasaminh.com",alt_muong:"Interior of the Bamboo Sunyata pavilion at the Muong Culture Museum, daylight falling through the bamboo lattice",
-w2_meta:"2017 · West Lake, Hanoi · 500 m²",w2_desc:"A bamboo cultural restaurant platform beside West Lake, woven from some 5,500 bamboo culms in the shape of a fish trap. An orange fabric canopy floats beneath the ridge skylight, softening the sun into a warm glow over the dining hall — a contemporary building made entirely of an ancient craft.",
+w2_meta:"2017 · West Lake, Hanoi",w2_desc:"A bamboo cultural restaurant platform beside West Lake, woven from some 5,500 bamboo culms in the shape of a fish trap. An orange fabric canopy floats beneath the ridge skylight, softening the sun into a warm glow over the dining hall — a contemporary building made entirely of an ancient craft.",
 w2_award:"Iron A' Design Award 2017–2018, Italy",cap_sound:"Sound of Empty Heart, West Lake, Hanoi — photo: ArchDaily / Akasha + Associates",alt_sound:"Interior of Sound of Empty Heart bamboo restaurant, orange fabric canopy beneath the vaulted bamboo roof",
 w3_meta:"2014 · Hanoi suburbs, Vietnam",w3_title:"House for a Diplomat",w3_desc:"A suburban house that gives old materials a second life: reclaimed brick, stone and roof tiles gathered from demolished buildings, composed beside a quiet garden pond. Published by designboom in 2014, it showed an international audience how Vietnamese memory can be built into a modern home.",
 w3_award:"Published by designboom, 2014",cap_diplomat:"House for a diplomat, Hanoi suburbs — photo: designboom",alt_diplomat:"Suburban house for a diplomat near Hanoi at dusk, traditional tiled roof beside a stone and glass wing",
@@ -469,10 +556,10 @@ p1_t:"Tre bản địa",p1_d:"Các cây tre được nối bằng chốt tre ng�
 p2_t:"Ánh sáng tự nhiên",p2_d:"Một khe giếng trời hẹp chạy dọc nóc mái, để nắng rơi qua lớp tre đan như ánh sáng xuyên tán rừng. Ngôi nhà được chiếu sáng, thông gió và làm mát bởi chính bầu trời.",
 p3_t:"Tĩnh lặng tâm linh",p3_d:"Hình khối lấy từ thang tre và lờ cá — những vật dụng khiêm nhường của đời sống Việt — nâng lên quy mô một gian nhà lớn. Bên trong, tiếng ồn đô thị tan biến. Kiến trúc trở thành nghệ thuật của tĩnh lặng.",
 works_kicker:"Công trình tiêu biểu",works_title:"Bốn công trình, một chất liệu",works_intro:"Một gian nhà bảo tàng, một sàn nhà hàng, một ngôi nhà cho nhà ngoại giao và một ngôi đền — mỗi công trình đều được ghi nhận ngoài biên giới Việt Nam.",
-w1_meta:"2014–2015 · Hòa Bình, Việt Nam · 350 m²",w1_desc:"Còn gọi là Bamboo Sunyata, gian nhà cho Bảo tàng Văn hóa Mường là một vỏ tre và lá lợp uốn cong liền mạch. Khe sáng mở dọc nóc mái; bên dưới, sàn đá giữ ký ức đời sống làng Mường. Thiết kế năm 2014, hoàn thành năm 2015, công trình đưa nghề tre Việt Nam lên sân khấu thế giới.",
+w1_meta:"2014–2015 · Hòa Bình, Việt Nam",w1_desc:"Còn gọi là Bamboo Sunyata, gian nhà cho Bảo tàng Văn hóa Mường là một vỏ tre và lá lợp uốn cong liền mạch. Khe sáng mở dọc nóc mái; bên dưới, sàn đá giữ ký ức đời sống làng Mường. Thiết kế năm 2014, hoàn thành năm 2015, công trình đưa nghề tre Việt Nam lên sân khấu thế giới.",
 w1_award:"Giải Bạc Kiến trúc văn hóa — American Architecture Prize 2016 · Giải Thiết kế vì cộng đồng — Hiệp hội Tre Hoa Kỳ 2016",
 cap_muong:"Bamboo Sunyata, Bảo tàng Văn hóa Mường — ảnh: akasaminh.com",alt_muong:"Bên trong gian nhà Bamboo Sunyata tại Bảo tàng Văn hóa Mường, ánh sáng rơi qua lớp tre đan",
-w2_meta:"2017 · Hồ Tây, Hà Nội · 500 m²",w2_desc:"Sàn nhà hàng văn hóa bằng tre bên Hồ Tây, đan từ khoảng 5.500 cây tre theo hình tượng lờ cá. Tấm vải cam lơ lửng dưới khe giếng trời, làm dịu nắng thành ánh ấm trên sảnh ăn — một công trình đương đại làm trọn vẹn từ nghề thủ công cổ xưa.",
+w2_meta:"2017 · Hồ Tây, Hà Nội",w2_desc:"Sàn nhà hàng văn hóa bằng tre bên Hồ Tây, đan từ khoảng 5.500 cây tre theo hình tượng lờ cá. Tấm vải cam lơ lửng dưới khe giếng trời, làm dịu nắng thành ánh ấm trên sảnh ăn — một công trình đương đại làm trọn vẹn từ nghề thủ công cổ xưa.",
 w2_award:"Giải Iron A' Design Award 2017–2018, Ý",cap_sound:"Sound of Empty Heart, Hồ Tây, Hà Nội — ảnh: ArchDaily / Akasha + Associates",alt_sound:"Bên trong nhà hàng tre Sound of Empty Heart, tấm vải cam dưới mái tre vòm",
 w3_meta:"2014 · Ngoại ô Hà Nội, Việt Nam",w3_title:"Nhà cho nhà ngoại giao",w3_desc:"Ngôi nhà ngoại ô cho vật liệu cũ một đời sống thứ hai: gạch, đá và ngói thu hồi từ những công trình đã dỡ bỏ, sắp đặt bên ao vườn yên tĩnh. Được designboom giới thiệu năm 2014, ngôi nhà cho khán giả quốc tế thấy ký ức Việt có thể xây vào một mái nhà hiện đại.",
 w3_award:"Được designboom giới thiệu, 2014",cap_diplomat:"Nhà cho nhà ngoại giao, ngoại ô Hà Nội — ảnh: designboom",alt_diplomat:"Nhà ngoại ô cho nhà ngoại giao gần Hà Nội lúc chạng vạng, mái ngói truyền thống bên khối đá và kính",
@@ -504,10 +591,10 @@ p1_t:"本土竹材",p1_d:"竹竿以短竹栓连接——这是越南村落匠人
 p2_t:"自然光",p2_d:"一道狭窄的天窗沿屋脊延伸，阳光穿过竹格栅洒落，如林冠之下的光。建筑由天空本身照明、通风与降温。",
 p3_t:"心灵的静默",p3_d:"形体取自竹梯与鱼篓——越南生活中谦逊的器具——放大为一座大厅的尺度。室内，城市的喧嚣消散。建筑成为静默的艺术。",
 works_kicker:"代表作品",works_title:"四座建筑，一种材料",works_intro:"一座博物馆亭、一座餐厅平台、一座外交官住宅与一座寺庙——每一座都在越南国境之外获得认可。",
-w1_meta:"2014–2015 · 越南和平省 · 350 m²",w1_desc:"又名 Bamboo Sunyata，这座为芒族文化博物馆建造的亭子是竹与茅草构成的单一流畅壳体。屋脊开出一道日光；下方石台保存着芒族村落生活的记忆。2014 年设计、2015 年建成，它将越南竹艺带上世界舞台。",
+w1_meta:"2014–2015 · 越南和平省",w1_desc:"又名 Bamboo Sunyata，这座为芒族文化博物馆建造的亭子是竹与茅草构成的单一流畅壳体。屋脊开出一道日光；下方石台保存着芒族村落生活的记忆。2014 年设计、2015 年建成，它将越南竹艺带上世界舞台。",
 w1_award:"文化建筑银奖——2016 年美国建筑奖 · 社区设计奖——2016 年美国竹协会",
 cap_muong:"Bamboo Sunyata，芒族文化博物馆——照片：akasaminh.com",alt_muong:"芒族文化博物馆 Bamboo Sunyata 竹亭内部，日光穿过竹格栅洒落",
-w2_meta:"2017 · 河内西湖 · 500 m²",w2_desc:"西湖畔的竹文化餐厅平台，以约 5,500 根竹竿按鱼篓的形状编织。橙色织物天幕悬浮于屋脊天窗之下，将阳光柔化为餐厅上方的暖光——一座完全由古老工艺建成的当代建筑。",
+w2_meta:"2017 · 河内西湖",w2_desc:"西湖畔的竹文化餐厅平台，以约 5,500 根竹竿按鱼篓的形状编织。橙色织物天幕悬浮于屋脊天窗之下，将阳光柔化为餐厅上方的暖光——一座完全由古老工艺建成的当代建筑。",
 w2_award:"2017–2018 年意大利 Iron A' Design Award",cap_sound:"Sound of Empty Heart，河内西湖——照片：ArchDaily / Akasha + Associates",alt_sound:"Sound of Empty Heart 竹餐厅内部，拱形竹屋顶下的橙色织物天幕",
 w3_meta:"2014 · 越南河内郊区",w3_title:"外交官住宅",w3_desc:"一座让旧材料重获新生的郊区住宅：从拆除建筑中回收的砖、石与瓦，静置于花园池塘之畔。2014 年经 designboom 刊载，它向国际观众展示越南记忆如何融入现代住宅。",
 w3_award:"2014 年 designboom 刊载",cap_diplomat:"外交官住宅，河内郊区——照片：designboom",alt_diplomat:"黄昏时分河内近郊的外交官住宅，传统瓦屋顶与石材玻璃翼楼相邻",
@@ -539,10 +626,10 @@ p1_t:"土地の竹",p1_d:"竹竿は短い竹の栓でつながれる——村の
 p2_t:"自然の光",p2_d:"屋根の棟に沿って細い天窓が走り、陽光が竹の格子を通して森の木漏れ日のように降り注ぐ。建物は空そのものに照らされ、換気され、冷やされる。",
 p3_t:"心の静寂",p3_d:"形は竹の梯子と魚を獲る籠——ベトナムの暮らしの慎ましい道具——から取られ、大広間の規模へと高められる。内部では都市の騒音が消える。建築は静寂の芸術となる。",
 works_kicker:"代表作",works_title:"四つの建物、一つの素材",works_intro:"博物館のパビリオン、レストランのプラットフォーム、外交官の家、そして寺院——いずれもベトナムの国境を越えて認められた。",
-w1_meta:"2014–2015 · ベトナム、ホアビン · 350 m²",w1_desc:"Bamboo Sunyata とも呼ばれるこのムオン文化博物館のパビリオンは、竹と茅による一つの流れるような殻である。棟に日光の切れ目が開き、下の石の壇がムオンの村の暮らしの記憶を宿す。2014年設計、2015年完成。ベトナムの竹細工を世界の舞台へ運んだ。",
+w1_meta:"2014–2015 · ベトナム、ホアビン",w1_desc:"Bamboo Sunyata とも呼ばれるこのムオン文化博物館のパビリオンは、竹と茅による一つの流れるような殻である。棟に日光の切れ目が開き、下の石の壇がムオンの村の暮らしの記憶を宿す。2014年設計、2015年完成。ベトナムの竹細工を世界の舞台へ運んだ。",
 w1_award:"文化建築 銀賞——アメリカ建築賞 2016 · コミュニティのためのデザイン賞——アメリカ竹協会 2016",
 cap_muong:"Bamboo Sunyata、ムオン文化博物館——写真：akasaminh.com",alt_muong:"ムオン文化博物館 Bamboo Sunyata の内部、竹の格子を通して降り注ぐ日光",
-w2_meta:"2017 · ハノイ、西湖 · 500 m²",w2_desc:"西湖のほとりの竹文化レストラン・プラットフォーム。約5,500本の竹竿を魚籠の形に編んだ。棟の天窓の下に浮かぶ橙色の布の天蓋が、陽光を食堂の上の温かな光へと和らげる——古い手仕事だけで建てられた現代建築。",
+w2_meta:"2017 · ハノイ、西湖",w2_desc:"西湖のほとりの竹文化レストラン・プラットフォーム。約5,500本の竹竿を魚籠の形に編んだ。棟の天窓の下に浮かぶ橙色の布の天蓋が、陽光を食堂の上の温かな光へと和らげる——古い手仕事だけで建てられた現代建築。",
 w2_award:"Iron A' Design Award 2017–2018、イタリア",cap_sound:"Sound of Empty Heart、ハノイ西湖——写真：ArchDaily / Akasha + Associates",alt_sound:"Sound of Empty Heart 竹レストランの内部、ヴォールト状の竹屋根の下の橙色の布天蓋",
 w3_meta:"2014 · ベトナム、ハノイ郊外",w3_title:"外交官のための家",w3_desc:"古い素材に二度目の命を与える郊外の家。解体された建物から集めた煉瓦、石、瓦が、静かな庭の池のそばに構成される。2014年に designboom に掲載され、ベトナムの記憶が現代の家に組み込まれる姿を国際的な読者に示した。",
 w3_award:"designboom 掲載、2014年",cap_diplomat:"外交官のための家、ハノイ郊外——写真：designboom",alt_diplomat:"夕暮れのハノイ近郊の外交官の家、伝統的な瓦屋根と石とガラスの棟",
@@ -574,10 +661,10 @@ p1_t:"토착 대나무",p1_d:"대나무 줄기는 짧은 대나무 못으로 연
 p2_t:"자연광",p2_d:"지붕 마루를 따라 좁은 채광창이 이어져 햇빛이 대나무 격자를 통해 숲의 캐노피 아래 빛처럼 쏟아진다. 건물은 하늘 자체에 의해 밝아지고 환기되며 식는다.",
 p3_t:"영적인 고요",p3_d:"형태는 대나무 사다리와 물고기 통발——베트남 삶의 겸손한 도구——에서 가져와 큰 홀의 규모로 높여진다. 안에서는 도시의 소음이 사라진다. 건축은 침묵의 예술이 된다.",
 works_kicker:"대표 작품",works_title:"네 개의 건물, 하나의 재료",works_intro:"박물관 정자, 레스토랑 플랫폼, 외교관의 집, 그리고 사원——모두 베트남 국경 너머에서 인정받았다.",
-w1_meta:"2014–2015 · 베트남 호아빈 · 350 m²",w1_desc:"Bamboo Sunyata라고도 불리는 이 므엉 문화박물관 정자는 대나무와 초가지붕으로 된 하나의 흐르는 껍질이다. 마루를 따라 햇빛의 틈이 열리고, 아래 돌 플랫폼은 므엉 마을 삶의 기억을 품는다. 2014년 설계, 2015년 완공. 베트남 대나무 공예를 세계 무대에 올렸다.",
+w1_meta:"2014–2015 · 베트남 호아빈",w1_desc:"Bamboo Sunyata라고도 불리는 이 므엉 문화박물관 정자는 대나무와 초가지붕으로 된 하나의 흐르는 껍질이다. 마루를 따라 햇빛의 틈이 열리고, 아래 돌 플랫폼은 므엉 마을 삶의 기억을 품는다. 2014년 설계, 2015년 완공. 베트남 대나무 공예를 세계 무대에 올렸다.",
 w1_award:"문화 건축 은상——미국 건축상 2016 · 커뮤니티를 위한 디자인상——미국 대나무협회 2016",
 cap_muong:"Bamboo Sunyata, 므엉 문화박물관——사진: akasaminh.com",alt_muong:"므엉 문화박물관 Bamboo Sunyata 내부, 대나무 격자를 통해 쏟아지는 햇빛",
-w2_meta:"2017 · 하노이 서호 · 500 m²",w2_desc:"서호 곁 대나무 문화 레스토랑 플랫폼. 약 5,500개의 대나무 줄기를 물고기 통발 모양으로 엮었다. 마루 채광창 아래 떠 있는 주황색 천 캐노피가 햇빛을 식당 위 따뜻한 빛으로 부드럽게 만든다——오래된 공예만으로 지은 현대 건축.",
+w2_meta:"2017 · 하노이 서호",w2_desc:"서호 곁 대나무 문화 레스토랑 플랫폼. 약 5,500개의 대나무 줄기를 물고기 통발 모양으로 엮었다. 마루 채광창 아래 떠 있는 주황색 천 캐노피가 햇빛을 식당 위 따뜻한 빛으로 부드럽게 만든다——오래된 공예만으로 지은 현대 건축.",
 w2_award:"Iron A' Design Award 2017–2018, 이탈리아",cap_sound:"Sound of Empty Heart, 하노이 서호——사진: ArchDaily / Akasha + Associates",alt_sound:"Sound of Empty Heart 대나무 레스토랑 내부, 볼트형 대나무 지붕 아래 주황색 천 캐노피",
 w3_meta:"2014 · 베트남 하노이 교외",w3_title:"외교관을 위한 집",w3_desc:"오래된 재료에 두 번째 삶을 주는 교외 주택. 철거된 건물에서 모은 벽돌, 돌, 기와가 조용한 정원 연못 곁에 구성된다. 2014년 designboom에 실려 베트남의 기억이 현대 주택에 담기는 모습을 국제 독자에게 보여주었다.",
 w3_award:"designboom 게재, 2014",cap_diplomat:"외교관을 위한 집, 하노이 교외——사진: designboom",alt_diplomat:"황혼의 하노이 근교 외교관 주택, 전통 기와지붕과 돌·유리 동",
@@ -609,10 +696,10 @@ p1_t:"Bambou du pays",p1_d:"Les chaumes de bambou sont reliés par la courte che
 p2_t:"Lumière naturelle",p2_d:"Une étroite verrière court le long du faîte de chaque toit, et le soleil tombe à travers le treillis de bambou comme la lumière sous une canopée. Le bâtiment est éclairé, ventilé et rafraîchi par le ciel lui-même.",
 p3_t:"Quiétude spirituelle",p3_d:"Les formes naissent de l'échelle de bambou et de la nasse à poissons — humbles outils de la vie vietnamienne — portés à l'échelle d'une grande salle. À l'intérieur, le bruit de la ville s'efface. L'architecture devient un art du silence.",
 works_kicker:"Œuvres choisies",works_title:"Quatre bâtiments, un matériau",works_intro:"Un pavillon de musée, une plateforme-restaurant, une maison de diplomate et un temple — chacun reconnu au-delà des frontières du Vietnam.",
-w1_meta:"2014–2015 · Hoa Binh, Vietnam · 350 m²",w1_desc:"Aussi appelé Bamboo Sunyata, ce pavillon du Musée de la culture Muong est une seule coque ondulante de bambou et de chaume. Une fente de lumière s'ouvre le long du faîte ; en dessous, une plateforme de pierre garde la mémoire de la vie du village muong. Conçu en 2014, achevé en 2015, il a porté l'artisanat vietnamien du bambou sur la scène mondiale.",
+w1_meta:"2014–2015 · Hoa Binh, Vietnam",w1_desc:"Aussi appelé Bamboo Sunyata, ce pavillon du Musée de la culture Muong est une seule coque ondulante de bambou et de chaume. Une fente de lumière s'ouvre le long du faîte ; en dessous, une plateforme de pierre garde la mémoire de la vie du village muong. Conçu en 2014, achevé en 2015, il a porté l'artisanat vietnamien du bambou sur la scène mondiale.",
 w1_award:"Médaille d'argent, Architecture culturelle — American Architecture Prize 2016 · Prix du design pour la communauté — American Bamboo Society 2016",
 cap_muong:"Bamboo Sunyata, Musée de la culture Muong — photo : akasaminh.com",alt_muong:"Intérieur du pavillon Bamboo Sunyata au Musée de la culture Muong, lumière tombant à travers le treillis de bambou",
-w2_meta:"2017 · Lac de l'Ouest, Hanoï · 500 m²",w2_desc:"Une plateforme-restaurant culturelle en bambou au bord du lac de l'Ouest, tissée d'environ 5 500 chaumes de bambou en forme de nasse à poissons. Un voile orange flotte sous la verrière du faîte et adoucit le soleil en une lueur chaude sur la salle — un bâtiment contemporain fait entièrement d'un artisanat ancien.",
+w2_meta:"2017 · Lac de l'Ouest, Hanoï",w2_desc:"Une plateforme-restaurant culturelle en bambou au bord du lac de l'Ouest, tissée d'environ 5 500 chaumes de bambou en forme de nasse à poissons. Un voile orange flotte sous la verrière du faîte et adoucit le soleil en une lueur chaude sur la salle — un bâtiment contemporain fait entièrement d'un artisanat ancien.",
 w2_award:"Iron A' Design Award 2017–2018, Italie",cap_sound:"Sound of Empty Heart, lac de l'Ouest, Hanoï — photo : ArchDaily / Akasha + Associates",alt_sound:"Intérieur du restaurant de bambou Sound of Empty Heart, voile orange sous le toit voûté de bambou",
 w3_meta:"2014 · Banlieue de Hanoï, Vietnam",w3_title:"Maison pour un diplomate",w3_desc:"Une maison de banlieue qui donne une seconde vie aux matériaux anciens : brique, pierre et tuiles récupérées de bâtiments démolis, composées près d'un étang de jardin tranquille. Publiée par designboom en 2014, elle a montré à un public international comment la mémoire vietnamienne peut s'inscrire dans une maison moderne.",
 w3_award:"Publiée par designboom, 2014",cap_diplomat:"Maison pour un diplomate, banlieue de Hanoï — photo : designboom",alt_diplomat:"Maison de diplomate près de Hanoï au crépuscule, toit de tuiles traditionnel près d'une aile de pierre et de verre",
@@ -644,10 +731,10 @@ p1_t:"Einheimischer Bambus",p1_d:"Bambushalme werden mit dem kurzen Bambusstift 
 p2_t:"Natürliches Licht",p2_d:"Ein schmales Oberlicht läuft entlang des Firsts jedes Daches, sodass Sonnenlicht durch das Bambusgeflecht fällt wie Licht unter einem Blätterdach. Das Gebäude wird vom Himmel selbst beleuchtet, belüftet und gekühlt.",
 p3_t:"Spirituelle Stille",p3_d:"Die Formen stammen von Bambusleiter und Fischreuse — bescheidenen Werkzeugen des vietnamesischen Lebens — erhoben auf den Maßstab einer Halle. Innen verstummt der Lärm der Stadt. Architektur wird zur Kunst der Stille.",
 works_kicker:"Ausgewählte Werke",works_title:"Vier Bauten, ein Material",works_intro:"Ein Museumspavillon, eine Restaurantplattform, ein Diplomatenhaus und ein Tempel — jeder über Vietnams Grenzen hinaus anerkannt.",
-w1_meta:"2014–2015 · Hoa Binh, Vietnam · 350 m²",w1_desc:"Auch Bamboo Sunyata genannt, ist dieser Pavillon für das Muong-Kulturmuseum eine einzige fließende Schale aus Bambus und Stroh. Ein Lichtschlitz öffnet sich entlang des Firsts; darunter bewahrt eine Steinplattform die Erinnerung an das Dorfleben der Muong. 2014 entworfen, 2015 vollendet, trug er vietnamesisches Bambushandwerk auf die Weltbühne.",
+w1_meta:"2014–2015 · Hoa Binh, Vietnam",w1_desc:"Auch Bamboo Sunyata genannt, ist dieser Pavillon für das Muong-Kulturmuseum eine einzige fließende Schale aus Bambus und Stroh. Ein Lichtschlitz öffnet sich entlang des Firsts; darunter bewahrt eine Steinplattform die Erinnerung an das Dorfleben der Muong. 2014 entworfen, 2015 vollendet, trug er vietnamesisches Bambushandwerk auf die Weltbühne.",
 w1_award:"Silbermedaille, Kulturarchitektur — American Architecture Prize 2016 · Design-for-Community-Preis — American Bamboo Society 2016",
 cap_muong:"Bamboo Sunyata, Muong-Kulturmuseum — Foto: akasaminh.com",alt_muong:"Inneres des Bamboo-Sunyata-Pavillons im Muong-Kulturmuseum, Tageslicht fällt durch das Bambusgeflecht",
-w2_meta:"2017 · Westsee, Hanoi · 500 m²",w2_desc:"Eine kulturelle Restaurantplattform aus Bambus am Westsee, aus rund 5.500 Bambushalmen in Form einer Fischreuse gewebt. Ein orangefarbenes Stoffsegel schwebt unter dem Firstoberlicht und mildert die Sonne zu warmem Glanz über dem Speisesaal — ein zeitgenössischer Bau ganz aus altem Handwerk.",
+w2_meta:"2017 · Westsee, Hanoi",w2_desc:"Eine kulturelle Restaurantplattform aus Bambus am Westsee, aus rund 5.500 Bambushalmen in Form einer Fischreuse gewebt. Ein orangefarbenes Stoffsegel schwebt unter dem Firstoberlicht und mildert die Sonne zu warmem Glanz über dem Speisesaal — ein zeitgenössischer Bau ganz aus altem Handwerk.",
 w2_award:"Iron A' Design Award 2017–2018, Italien",cap_sound:"Sound of Empty Heart, Westsee, Hanoi — Foto: ArchDaily / Akasha + Associates",alt_sound:"Inneres des Bambusrestaurants Sound of Empty Heart, orangefarbenes Stoffsegel unter dem gewölbten Bambusdach",
 w3_meta:"2014 · Vororte von Hanoi, Vietnam",w3_title:"Haus für einen Diplomaten",w3_desc:"Ein Vorstadthaus, das alten Materialien ein zweites Leben gibt: Ziegel, Stein und Dachziegel aus abgerissenen Gebäuden, komponiert an einem ruhigen Gartenteich. 2014 von designboom veröffentlicht, zeigte es einem internationalen Publikum, wie vietnamesische Erinnerung in ein modernes Haus eingebaut werden kann.",
 w3_award:"Veröffentlicht von designboom, 2014",cap_diplomat:"Haus für einen Diplomaten, Vororte von Hanoi — Foto: designboom",alt_diplomat:"Vorstadthaus für einen Diplomaten nahe Hanoi in der Dämmerung, traditionelles Ziegeldach neben Stein- und Glasflügel",
@@ -679,10 +766,10 @@ p1_t:"Bambú nativo",p1_d:"Las cañas de bambú se unen con la clavija corta de 
 p2_t:"Luz natural",p2_d:"Un estrecho lucernario recorre la cumbrera de cada techo, y el sol cae a través del entramado de bambú como la luz bajo el dosel del bosque. El edificio es iluminado, ventilado y enfriado por el propio cielo.",
 p3_t:"Quietud espiritual",p3_d:"Las formas nacen de la escalera de bambú y la nasa de pesca — humildes herramientas de la vida vietnamita — elevadas a la escala de una gran sala. Dentro, el ruido de la ciudad se apaga. La arquitectura se vuelve arte del silencio.",
 works_kicker:"Obras seleccionadas",works_title:"Cuatro edificios, un material",works_intro:"Un pabellón de museo, una plataforma-restaurante, una casa para un diplomático y un templo — cada uno reconocido más allá de las fronteras de Vietnam.",
-w1_meta:"2014–2015 · Hoa Binh, Vietnam · 350 m²",w1_desc:"También llamado Bamboo Sunyata, este pabellón para el Museo de la Cultura Muong es una sola cáscara ondulante de bambú y paja. Una rendija de luz se abre a lo largo de la cumbrera; debajo, una plataforma de piedra guarda la memoria de la vida aldeana muong. Diseñado en 2014 y terminado en 2015, llevó la artesanía vietnamita del bambú al escenario mundial.",
+w1_meta:"2014–2015 · Hoa Binh, Vietnam",w1_desc:"También llamado Bamboo Sunyata, este pabellón para el Museo de la Cultura Muong es una sola cáscara ondulante de bambú y paja. Una rendija de luz se abre a lo largo de la cumbrera; debajo, una plataforma de piedra guarda la memoria de la vida aldeana muong. Diseñado en 2014 y terminado en 2015, llevó la artesanía vietnamita del bambú al escenario mundial.",
 w1_award:"Medalla de Plata, Arquitectura cultural — American Architecture Prize 2016 · Premio de Diseño para la Comunidad — American Bamboo Society 2016",
 cap_muong:"Bamboo Sunyata, Museo de la Cultura Muong — foto: akasaminh.com",alt_muong:"Interior del pabellón Bamboo Sunyata en el Museo de la Cultura Muong, luz cayendo a través del entramado de bambú",
-w2_meta:"2017 · Lago del Oeste, Hanói · 500 m²",w2_desc:"Una plataforma-restaurante cultural de bambú junto al Lago del Oeste, tejida con unas 5.500 cañas de bambú en forma de nasa de pesca. Un velo naranja flota bajo el lucernario de la cumbrera y suaviza el sol en un resplandor cálido sobre el comedor — un edificio contemporáneo hecho enteramente de un oficio antiguo.",
+w2_meta:"2017 · Lago del Oeste, Hanói",w2_desc:"Una plataforma-restaurante cultural de bambú junto al Lago del Oeste, tejida con unas 5.500 cañas de bambú en forma de nasa de pesca. Un velo naranja flota bajo el lucernario de la cumbrera y suaviza el sol en un resplandor cálido sobre el comedor — un edificio contemporáneo hecho enteramente de un oficio antiguo.",
 w2_award:"Iron A' Design Award 2017–2018, Italia",cap_sound:"Sound of Empty Heart, Lago del Oeste, Hanói — foto: ArchDaily / Akasha + Associates",alt_sound:"Interior del restaurante de bambú Sound of Empty Heart, velo naranja bajo el techo abovedado de bambú",
 w3_meta:"2014 · Afueras de Hanói, Vietnam",w3_title:"Casa para un diplomático",w3_desc:"Una casa suburbana que da una segunda vida a materiales antiguos: ladrillo, piedra y tejas recuperados de edificios demolidos, compuestos junto a un tranquilo estanque de jardín. Publicada por designboom en 2014, mostró a un público internacional cómo la memoria vietnamita puede construirse dentro de una casa moderna.",
 w3_award:"Publicada por designboom, 2014",cap_diplomat:"Casa para un diplomático, afueras de Hanói — foto: designboom",alt_diplomat:"Casa suburbana para un diplomático cerca de Hanói al atardecer, techo de tejas tradicional junto a un ala de piedra y vidrio",
@@ -1019,6 +1106,8 @@ j4_b1:"En Vietnam, la forma más antigua de unir el bambú es también la más s
 j4_b2:"La unión permite que miles de cañas actúen como una sola cáscara tejida, como en Bamboo Sunyata y Sound of Empty Heart. Documentar y desarrollar este oficio — su fuerza, sus límites, su enseñanza — es una dirección central de investigación de SILENCE Architecture."}
 };
 for(var k in EXTRA){ if(I18N[k]){ for(var key in EXTRA[k]) I18N[k][key]=EXTRA[k][key]; } }
+var EXTRA2={"en": {"hero_cta_works": "View built works", "hero_cta_contact": "Discuss a project", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture, Hanoi. <strong>SILENCE</strong> is the design philosophy.", "services_kicker": "Studio services", "services_title": "What the studio designs", "services_intro": "Bamboo architecture for culture, worship, dwelling and gathering — designed in Hanoi, open to collaboration internationally.", "svc_culture_t": "Cultural", "svc_culture_d": "Museum pavilions, exhibition halls and community spaces in native bamboo.", "svc_spiritual_t": "Spiritual", "svc_spiritual_d": "Temples and sacred spaces shaped by daylight, water and stillness.", "svc_housing_t": "Housing", "svc_housing_d": "Homes that give local and reclaimed materials a second life.", "svc_commercial_t": "Commercial", "svc_commercial_d": "Restaurants and hospitality spaces woven from traditional craft.", "results_one": "{n} work shown", "results_other": "{n} works shown", "illustration_label": "Illustration", "award_source": "Source", "photo_credit": "Photography and project sources:", "strip_designboom": "Published by designboom", "a_designboom": "House for a Diplomat published — <span>designboom</span>", "area_note": "studio profile; published sources vary", "language_label": "Language"}, "vi": {"hero_cta_works": "Xem công trình đã xây", "hero_cta_contact": "Trao đổi một dự án", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture, Hà Nội. <strong>SILENCE</strong> là triết lý thiết kế.", "services_kicker": "Dịch vụ của xưởng", "services_title": "Xưởng thiết kế những gì", "services_intro": "Kiến trúc tre cho văn hóa, tâm linh, nhà ở và sum họp — thiết kế tại Hà Nội, sẵn sàng hợp tác quốc tế.", "svc_culture_t": "Văn hóa", "svc_culture_d": "Gian nhà bảo tàng, sảnh triển lãm và không gian cộng đồng bằng tre bản địa.", "svc_spiritual_t": "Tâm linh", "svc_spiritual_d": "Đền thờ và không gian thiêng liêng được tạo hình bởi ánh sáng, mặt nước và tĩnh lặng.", "svc_housing_t": "Nhà ở", "svc_housing_d": "Ngôi nhà cho vật liệu địa phương và vật liệu tái sử dụng một đời sống thứ hai.", "svc_commercial_t": "Thương mại", "svc_commercial_d": "Nhà hàng và không gian dịch vụ đan dệt từ nghề thủ công truyền thống.", "results_one": "Hiển thị {n} công trình", "results_other": "Hiển thị {n} công trình", "illustration_label": "Hình minh họa", "award_source": "Nguồn", "photo_credit": "Ảnh và nguồn công trình:", "strip_designboom": "Được designboom giới thiệu", "a_designboom": "Nhà cho nhà ngoại giao được giới thiệu — <span>designboom</span>", "area_note": "theo hồ sơ xưởng; các nguồn đã công bố có khác biệt", "language_label": "Ngôn ngữ"}, "zh": {"hero_cta_works": "查看已建成作品", "hero_cta_contact": "洽谈项目", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture，河内。<strong>SILENCE</strong> 是其设计理念。", "services_kicker": "工作室服务", "services_title": "工作室的设计领域", "services_intro": "为文化、信仰、居住与相聚而作的竹建筑——在河内设计，面向国际合作。", "svc_culture_t": "文化", "svc_culture_d": "以本土竹材建造的博物馆亭、展厅与社区空间。", "svc_spiritual_t": "神圣", "svc_spiritual_d": "由日光、水面与静默塑造的寺庙与神圣空间。", "svc_housing_t": "住宅", "svc_housing_d": "让本土与回收材料获得第二次生命的住宅。", "svc_commercial_t": "商业", "svc_commercial_d": "以传统工艺编织的餐厅与接待空间。", "results_one": "显示 {n} 件作品", "results_other": "显示 {n} 件作品", "illustration_label": "插图", "award_source": "来源", "photo_credit": "摄影与项目来源：", "strip_designboom": "designboom 刊载", "a_designboom": "外交官住宅获刊载 — <span>designboom</span>", "area_note": "据工作室资料；已发表来源数字不一", "language_label": "语言"}, "ja": {"hero_cta_works": "竣工作品を見る", "hero_cta_contact": "プロジェクトを相談する", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture、ハノイ。<strong>SILENCE</strong> は設計思想です。", "services_kicker": "スタジオの業務", "services_title": "設計する建築", "services_intro": "文化、信仰、住まい、集いのための竹建築——ハノイで設計し、国際協働に開かれています。", "svc_culture_t": "文化", "svc_culture_d": "地元の竹による博物館パビリオン、展示ホール、地域の空間。", "svc_spiritual_t": "信仰", "svc_spiritual_d": "日光、水、静けさによって形づくられる寺院と聖なる空間。", "svc_housing_t": "住宅", "svc_housing_d": "地元素材と再利用素材に第二の命を与える住まい。", "svc_commercial_t": "商業", "svc_commercial_d": "伝統工芸で編まれたレストランとホスピタリティ空間。", "results_one": "{n} 件の作品を表示", "results_other": "{n} 件の作品を表示", "illustration_label": "イラスト", "award_source": "出典", "photo_credit": "写真・プロジェクト出典：", "strip_designboom": "designboom 掲載", "a_designboom": "外交官の家が掲載 — <span>designboom</span>", "area_note": "スタジオ資料による。公表出典により数値が異なる", "language_label": "言語"}, "ko": {"hero_cta_works": "완공 작품 보기", "hero_cta_contact": "프로젝트 상담하기", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture, 하노이. <strong>SILENCE</strong>는 설계 철학입니다.", "services_kicker": "스튜디오 서비스", "services_title": "스튜디오가 설계하는 건축", "services_intro": "문화, 신앙, 주거, 모임을 위한 대나무 건축 — 하노이에서 설계하고 국제 협업에 열려 있습니다.", "svc_culture_t": "문화", "svc_culture_d": "토착 대나무로 지은 박물관 파빌리온, 전시장, 공동체 공간.", "svc_spiritual_t": "신앙", "svc_spiritual_d": "햇빛과 물, 고요함으로 빚어진 사찰과 성스러운 공간.", "svc_housing_t": "주거", "svc_housing_d": "지역 재료와 재사용 재료에 두 번째 생명을 주는 집.", "svc_commercial_t": "상업", "svc_commercial_d": "전통 공예로 엮은 레스토랑과 접객 공간.", "results_one": "작품 {n}점 표시", "results_other": "작품 {n}점 표시", "illustration_label": "일러스트", "award_source": "출처", "photo_credit": "사진 및 프로젝트 출처:", "strip_designboom": "designboom 게재", "a_designboom": "외교관 주택 게재 — <span>designboom</span>", "area_note": "스튜디오 자료 기준, 발표 출처마다 다름", "language_label": "언어"}, "fr": {"hero_cta_works": "Voir les œuvres construites", "hero_cta_contact": "Discuter d’un projet", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture, Hanoï. <strong>SILENCE</strong> est la philosophie de conception.", "services_kicker": "Services du studio", "services_title": "Ce que le studio conçoit", "services_intro": "Une architecture de bambou pour la culture, le sacré, l’habitat et le rassemblement — conçue à Hanoï, ouverte aux collaborations internationales.", "svc_culture_t": "Culture", "svc_culture_d": "Pavillons de musée, halls d’exposition et espaces communautaires en bambou local.", "svc_spiritual_t": "Sacré", "svc_spiritual_d": "Temples et espaces sacrés façonnés par la lumière, l’eau et le silence.", "svc_housing_t": "Habitat", "svc_housing_d": "Des maisons qui donnent une seconde vie aux matériaux locaux et de réemploi.", "svc_commercial_t": "Commercial", "svc_commercial_d": "Restaurants et espaces d’accueil tissés par l’artisanat traditionnel.", "results_one": "{n} œuvre affichée", "results_other": "{n} œuvres affichées", "illustration_label": "Illustration", "award_source": "Source", "photo_credit": "Photographies et sources des projets :", "strip_designboom": "Publié par designboom", "a_designboom": "Maison pour un diplomate publiée — <span>designboom</span>", "area_note": "dossier du studio ; les sources publiées varient", "language_label": "Langue"}, "de": {"hero_cta_works": "Gebautes ansehen", "hero_cta_contact": "Ein Projekt besprechen", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture, Hanoi. <strong>SILENCE</strong> ist die Entwurfsphilosophie.", "services_kicker": "Leistungen des Studios", "services_title": "Was das Studio entwirft", "services_intro": "Bambusarchitektur für Kultur, Glauben, Wohnen und Begegnung — entworfen in Hanoi, offen für internationale Zusammenarbeit.", "svc_culture_t": "Kultur", "svc_culture_d": "Museumspavillons, Ausstellungshallen und Gemeinschaftsräume aus einheimischem Bambus.", "svc_spiritual_t": "Sakral", "svc_spiritual_d": "Tempel und sakrale Räume, geformt von Tageslicht, Wasser und Stille.", "svc_housing_t": "Wohnen", "svc_housing_d": "Häuser, die lokalen und wiederverwendeten Materialien ein zweites Leben geben.", "svc_commercial_t": "Gewerbe", "svc_commercial_d": "Restaurants und Gastgewerberäume, gewoben aus traditionellem Handwerk.", "results_one": "{n} Werk angezeigt", "results_other": "{n} Werke angezeigt", "illustration_label": "Illustration", "award_source": "Quelle", "photo_credit": "Fotografie und Projektquellen:", "strip_designboom": "Von designboom veröffentlicht", "a_designboom": "Haus für einen Diplomaten veröffentlicht — <span>designboom</span>", "area_note": "Studioangabe; veröffentlichte Quellen weichen ab", "language_label": "Sprache"}, "es": {"hero_cta_works": "Ver obras construidas", "hero_cta_contact": "Hablar de un proyecto", "identity_line": "<strong>Akasa Minh</strong> — Akasha + Associates Architecture, Hanói. <strong>SILENCE</strong> es la filosofía de diseño.", "services_kicker": "Servicios del estudio", "services_title": "Qué diseña el estudio", "services_intro": "Arquitectura de bambú para la cultura, lo sagrado, la vivienda y el encuentro — diseñada en Hanói, abierta a la colaboración internacional.", "svc_culture_t": "Cultura", "svc_culture_d": "Pabellones de museo, salas de exposición y espacios comunitarios en bambú local.", "svc_spiritual_t": "Sagrado", "svc_spiritual_d": "Templos y espacios sagrados moldeados por la luz, el agua y el silencio.", "svc_housing_t": "Vivienda", "svc_housing_d": "Casas que dan una segunda vida a los materiales locales y reutilizados.", "svc_commercial_t": "Comercial", "svc_commercial_d": "Restaurantes y espacios de hospitalidad tejidos con artesanía tradicional.", "results_one": "{n} obra mostrada", "results_other": "{n} obras mostradas", "illustration_label": "Ilustración", "award_source": "Fuente", "photo_credit": "Fotografía y fuentes de los proyectos:", "strip_designboom": "Publicado por designboom", "a_designboom": "Casa para un diplomático publicada — <span>designboom</span>", "area_note": "ficha del estudio; las fuentes publicadas varían", "language_label": "Idioma"}};
+for(var k2 in EXTRA2){ if(I18N[k2]){ for(var key2 in EXTRA2[k2]) I18N[k2][key2]=EXTRA2[k2][key2]; } }
 </script>
 <script>
 (function(){
@@ -1035,12 +1124,12 @@ var PROJECTS=[
  {id:"mother",cat:"spiritual",title:"Mother Temple — Moonlight Space",year:"2023",area:"—",svg:true,meta:"w4_meta",desc:"w4_desc",award:"w4_award",cap:"cap_mother",alt:"alt_mother",loc:"loc_mother",mat:"mat_mother",matstory:"matstory_mother"}
 ];
 var ARTICLES=[{id:"j1"},{id:"j2"},{id:"j3"},{id:"j4"}];
-var MOTHER_SVG='<svg viewBox="0 0 400 300" role="img" aria-label="Mother Temple illustration" style="background:linear-gradient(180deg,#16211a,#0d130f)"><circle cx="312" cy="62" r="34" fill="#e3c07f"/><circle cx="312" cy="62" r="50" fill="none" stroke="#c9a35c" stroke-opacity=".4"/><g stroke="#c9a35c" stroke-width="5" fill="none" stroke-linecap="round"><path d="M40 218 Q200 92 360 218"/><path d="M76 218 Q200 122 324 218" stroke-opacity=".65"/><path d="M112 218 Q200 150 288 218" stroke-opacity=".4"/></g><g stroke="#8a6a2f" stroke-width="6" stroke-linecap="round"><path d="M76 218 V272"/><path d="M140 218 V272"/><path d="M200 218 V272"/><path d="M260 218 V272"/><path d="M324 218 V272"/></g><rect x="40" y="272" width="320" height="7" fill="#c9a35c"/><circle cx="200" cy="248" r="7" fill="#e3c07f"/></svg>';
+var MOTHER_SVG='<svg viewBox="0 0 800 600" role="img" aria-label="Mother Temple illustration"><defs><linearGradient id="msky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2b33"/><stop offset=".62" stop-color="#2c3a32"/><stop offset="1" stop-color="#101711"/></linearGradient><radialGradient id="mmoon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e3ae"/><stop offset=".72" stop-color="#e3c07f"/><stop offset="1" stop-color="#e3c07f" stop-opacity="0"/></radialGradient><linearGradient id="mwater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#31473d"/><stop offset="1" stop-color="#0c130f"/></linearGradient></defs><rect width="800" height="600" fill="url(#msky)"/><circle cx="622" cy="118" r="104" fill="url(#mmoon)" opacity=".55"/><circle cx="622" cy="118" r="52" fill="#efdcab"/><g fill="#e9dfc9" opacity=".75"><circle cx="96" cy="78" r="2.4"/><circle cx="212" cy="132" r="1.8"/><circle cx="356" cy="66" r="2.1"/><circle cx="492" cy="104" r="1.6"/><circle cx="724" cy="220" r="2"/></g><path d="M0 392 Q180 318 360 378 T800 362 V600 H0 Z" fill="#17231a"/><path d="M0 430 Q240 382 470 420 T800 408 V600 H0 Z" fill="url(#mwater)"/><g stroke="#c9a35c" fill="none" stroke-linecap="round"><path d="M92 408 Q400 168 708 408" stroke-width="13"/><path d="M150 408 Q400 222 650 408" stroke-width="8" opacity=".72"/><path d="M212 408 Q400 272 588 408" stroke-width="5" opacity=".48"/></g><g stroke="#8a6a2f" stroke-width="5" opacity=".8"><path d="M170 356 L196 408"/><path d="M252 300 L272 408"/><path d="M340 262 L350 408"/><path d="M452 262 L444 408"/><path d="M544 300 L526 408"/><path d="M626 356 L602 408"/></g><g stroke="#6f5427" stroke-width="11" stroke-linecap="round"><path d="M164 408 V500"/><path d="M282 408 V500"/><path d="M400 408 V500"/><path d="M518 408 V500"/><path d="M636 408 V500"/></g><ellipse cx="400" cy="508" rx="318" ry="20" fill="none" stroke="#c9a35c" stroke-opacity=".55" stroke-width="4"/><g stroke="#e3c07f" stroke-linecap="round" opacity=".55"><path d="M286 540 H514" stroke-width="4"/><path d="M332 564 H468" stroke-width="3"/><path d="M584 500 H668" stroke-width="3"/></g><circle cx="400" cy="452" r="13" fill="#f0d49a"/></svg>';
 function t(key){var d=I18N[lang]||I18N.en; return d[key]||I18N.en[key]||key;}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function pTitle(p){return p.titleKey?t(p.titleKey):p.title;}
 function mediaHTML(p,cls){
- if(p.svg) return '<div class="thumb">'+MOTHER_SVG+'</div>';
+ if(p.svg) return '<div class="thumb">'+MOTHER_SVG+'<span class="illustration-badge">'+esc(t("illustration_label"))+'</span></div>';
  return '<div class="thumb"><img src="'+p.img+'" alt="'+esc(t(p.alt))+'" loading="lazy"></div>';
 }
 function cardHTML(p){
@@ -1050,10 +1139,11 @@ function cardHTML(p){
 function renderDynamic(){
  document.getElementById("home-works").innerHTML=PROJECTS.map(cardHTML).join("");
  var list=PROJECTS.filter(function(p){return filter==="all"||p.cat===filter;});
- document.getElementById("works-grid").innerHTML=list.map(cardHTML).join("");
+ var wg=document.getElementById("works-grid"); wg.innerHTML=list.map(cardHTML).join(""); wg.classList.toggle("single",list.length===1);
+ document.getElementById("filter-count").textContent=t(list.length===1?"results_one":"results_other").replace("{n}",list.length);
  document.getElementById("home-strip").innerHTML=
-  '<div><b>2016</b><span>'+esc(t("strip1"))+'</span></div><div><b>2017–18</b><span>'+esc(t("strip2"))+'</span></div>'+
-  '<div><b>2018–19</b><span>'+esc(t("strip3"))+'</span></div><div><b>2023</b><span>'+esc(t("strip4"))+'</span></div>';
+  '<div><b>2014</b><span>'+esc(t("strip_designboom"))+'</span></div><div><b>2016</b><span>'+esc(t("strip1"))+'</span></div>'+
+  '<div><b>2017–18</b><span>'+esc(t("strip2"))+'</span></div><div><b>2023</b><span>'+esc(t("strip4"))+'</span></div>';
  var tl=[[1996,"tl1996"],[2004,"tl2004"],[2014,"tl2014"],[2015,"tl2015"],[2016,"tl2016"],[2017,"tl2017"],[2023,"tl2023"]];
  document.getElementById("profile-timeline").innerHTML=tl.map(function(r){
   return '<div class="tl-row"><div class="tl-year">'+r[0]+'</div><p>'+esc(t(r[1]))+'</p></div>';}).join("");
@@ -1077,7 +1167,7 @@ function renderProject(id){
  '<dl class="specs">'+
  '<div><dt>'+esc(t("spec_year"))+'</dt><dd>'+p.year+'</dd></div>'+
  '<div><dt>'+esc(t("spec_location"))+'</dt><dd>'+esc(t(p.loc))+'</dd></div>'+
- '<div><dt>'+esc(t("spec_area"))+'</dt><dd>'+p.area+'</dd></div>'+
+ '<div><dt>'+esc(t("spec_area"))+'</dt><dd>'+p.area+(p.area!=="—"?' <span style="color:var(--ink-dim);font-size:13.5px">('+esc(t("area_note"))+')</span>':'')+'</dd></div>'+
  '<div><dt>'+esc(t("spec_material"))+'</dt><dd>'+esc(t(p.mat))+'</dd></div>'+
  '<div><dt>'+esc(t("spec_role"))+'</dt><dd>'+esc(t("role_lead"))+'</dd></div></dl></div>'+
  '<div class="next-proj"><p class="kicker">'+esc(t("next_project"))+'</p><a href="#/project/'+next.id+'">'+esc(pTitle(next))+' →</a></div>';
@@ -1097,6 +1187,9 @@ function applyLang(){
  document.querySelectorAll("[data-i18n]").forEach(function(el){el.textContent=t(el.getAttribute("data-i18n"));});
  document.querySelectorAll("[data-i18n-html]").forEach(function(el){el.innerHTML=t(el.getAttribute("data-i18n-html"));});
  document.querySelectorAll(".langs button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-lang")===lang?"true":"false");});
+ var NAMES={vi:"Tiếng Việt",en:"English",zh:"中文",ja:"日本語",ko:"한국어",fr:"Français",de:"Deutsch",es:"Español"};
+ document.getElementById("lang-current").textContent=NAMES[lang]||"English";
+ document.getElementById("lang-btn").setAttribute("aria-label",t("language_label")+": "+(NAMES[lang]||lang));
  renderDynamic(); updateTitle();
 }
 var PAGE_TITLES={home:null,works:"nav_works",profile:"nav_profile",ideas:null,research:"nav_research",journal:"nav_journal",awards:"nav_awards",contact:"nav_contact"};
@@ -1135,8 +1228,13 @@ function animateIn(){
  if(items.length) gsap.fromTo(items,{y:18},{y:0,duration:.6,stagger:.05,ease:"power2.out",overwrite:true,clearProps:"transform"});
  if(window.ScrollTrigger){try{ScrollTrigger.refresh();}catch(e){}}
 }
+var langPanel=document.getElementById("lang-panel"),langBtn=document.getElementById("lang-btn");
+function closeLang(){langPanel.hidden=true;langBtn.setAttribute("aria-expanded","false");}
+langBtn.addEventListener("click",function(e){e.stopPropagation();var open=langPanel.hidden;langPanel.hidden=!open;langBtn.setAttribute("aria-expanded",open?"true":"false");});
 document.querySelectorAll(".langs button").forEach(function(b){
- b.addEventListener("click",function(){lang=b.getAttribute("data-lang");applyLang();animateIn();});
+ b.addEventListener("click",function(){lang=b.getAttribute("data-lang");closeLang();
+  try{var qs=new URLSearchParams(location.search);qs.set("lang",lang);history.replaceState(null,"",location.pathname+"?"+qs.toString()+location.hash);}catch(e){}
+  applyLang();animateIn();});
 });
 document.querySelectorAll("#filters button").forEach(function(b){
  b.addEventListener("click",function(){
@@ -1145,10 +1243,15 @@ document.querySelectorAll("#filters button").forEach(function(b){
   renderDynamic(); animateIn();
  });
 });
-document.getElementById("menu-btn").addEventListener("click",function(){
- var nav=document.getElementById("main-nav"); var open=nav.classList.toggle("open");
- this.setAttribute("aria-expanded",open?"true":"false");
+var menuBtn=document.getElementById("menu-btn"),mainNav=document.getElementById("main-nav");
+function closeMenu(){mainNav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");}
+menuBtn.addEventListener("click",function(e){e.stopPropagation();var open=mainNav.classList.toggle("open");
+ this.setAttribute("aria-expanded",open?"true":"false");});
+document.addEventListener("click",function(e){
+ if(!mainNav.contains(e.target)&&e.target!==menuBtn)closeMenu();
+ if(!langPanel.contains(e.target)&&!langBtn.contains(e.target))closeLang();
 });
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeMenu();closeLang();}});
 document.getElementById("copy-mail").addEventListener("click",function(){
  var msg=document.getElementById("copy-msg");
  function done(){msg.textContent=t("copied");}
@@ -1174,8 +1277,8 @@ function initScene(){
  var canvas=document.getElementById("scene");
  canvas.addEventListener("webglcontextlost",function(e){e.preventDefault();canvas.style.display="none";});
  var isSmall=Math.min(window.innerWidth,window.innerHeight)<760;
- var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:false,alpha:false});
- var prTarget=Math.min(window.devicePixelRatio||1,isSmall?1.5:1.75),prCurrent=.8;
+ var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:false,powerPreference:"high-performance"});
+ var prTarget=Math.min(window.devicePixelRatio||1,isSmall?2:2.25),prCurrent=Math.min(1.25,prTarget);
  renderer.setPixelRatio(prCurrent);
  renderer.setClearColor(0xb9c6b4,1);
  renderer.outputColorSpace=THREE.SRGBColorSpace;
@@ -1337,6 +1440,16 @@ function initScene(){
    gr.addColorStop(0,"rgba(255,255,255,"+rr(.05,.16)+")");gr.addColorStop(1,"rgba(255,255,255,0)");
    g.fillStyle=gr;g.beginPath();g.ellipse(x,y,rad,rad*.34,0,0,7);g.fill();
   }
+  g.globalCompositeOperation="destination-in";
+  var fadeX=g.createLinearGradient(0,0,w,0);
+  fadeX.addColorStop(0,"rgba(0,0,0,0)");fadeX.addColorStop(.22,"rgba(0,0,0,1)");
+  fadeX.addColorStop(.78,"rgba(0,0,0,1)");fadeX.addColorStop(1,"rgba(0,0,0,0)");
+  g.fillStyle=fadeX;g.fillRect(0,0,w,h);
+  var fadeY=g.createLinearGradient(0,0,0,h);
+  fadeY.addColorStop(0,"rgba(0,0,0,0)");fadeY.addColorStop(.35,"rgba(0,0,0,1)");
+  fadeY.addColorStop(.65,"rgba(0,0,0,1)");fadeY.addColorStop(1,"rgba(0,0,0,0)");
+  g.fillStyle=fadeY;g.fillRect(0,0,w,h);
+  g.globalCompositeOperation="source-over";
  },1,1);
  /* ---------- materials ---------- */
  function std(o){return new THREE.MeshStandardMaterial(o);}
@@ -1345,14 +1458,14 @@ function initScene(){
  var bambooTubeDark=std({map:bambooTexH,color:0xa37c46,roughness:.74});
  var bambooSegMat=lam({map:bambooTexV,color:0xd6ba84});
  var bambooDarkMat=lam({map:bambooTexV,color:0x9a7643});
- var thatchMat=std({map:thatchTex,bumpMap:thatchTex,bumpScale:.9,color:0xb3a284,roughness:.97,side:THREE.DoubleSide});
- var thatchDarkMat=std({map:thatchTex,bumpMap:thatchTex,bumpScale:1.1,color:0x9c8a6d,roughness:.98,side:THREE.DoubleSide});
+ var thatchMat=std({map:thatchTex,bumpMap:thatchTex,bumpScale:.9,color:0xc4b294,roughness:.97,side:THREE.DoubleSide});
+ var thatchDarkMat=std({map:thatchTex,bumpMap:thatchTex,bumpScale:1.1,color:0xae9c7c,roughness:.98,side:THREE.DoubleSide});
  var wovenMat=std({map:wovenTex,color:0xe2c28e,roughness:.92,side:THREE.DoubleSide});
  var stoneMat=lam({map:stoneTex,color:0xbdb8aa});
  var slabMat=lam({map:slabTex,color:0xcac2ae});
  var rockMat=lam({color:0x55524b,flatShading:true});
  var trunkMat=lam({map:bambooTexV,color:0x5d4a30});
- var canopyMat=lam({color:0xffffff});
+ var canopyMat=lam({color:0xffffff,flatShading:true});
  var culmMat=lam({map:bambooTexV,color:0x7d8a52});
  var leafMat=new THREE.MeshLambertMaterial({map:leafTex,alphaTest:.5,side:THREE.DoubleSide,color:0xffffff});
  var lanternMat=lam({color:0xe8a558,emissive:0xff9a3d,emissiveIntensity:.15});
@@ -1416,7 +1529,7 @@ function initScene(){
  var hemi=new THREE.HemisphereLight(0xcfe4e2,0x33402c,.85); scene.add(hemi);
  var sun=new THREE.DirectionalLight(0xffe7bd,3.2);
  sun.position.set(18,26,10); sun.castShadow=true;
- sun.shadow.mapSize.set(768,768);
+ sun.shadow.mapSize.set(isSmall?1024:2048,isSmall?1024:2048);
  sun.shadow.camera.left=-18;sun.shadow.camera.right=18;
  sun.shadow.camera.top=18;sun.shadow.camera.bottom=-18;
  sun.shadow.camera.near=2;sun.shadow.camera.far=75;
@@ -1436,40 +1549,114 @@ function initScene(){
   }
   groundGeo.computeVertexNormals();
  })();
- var ground=new THREE.Mesh(groundGeo,lam({map:groundTex,color:0xbcc7a2}));
+ var ground=new THREE.Mesh(groundGeo,lam({map:groundTex,color:0xd2dcb4}));
  ground.rotation.x=-Math.PI/2; ground.position.y=-.04; ground.receiveShadow=true; world.add(ground);
 
+ /* Layered mist mountains: each range is a shader plane whose silhouette is
+    carved by fbm noise, feathered into the sky, graded crest-to-base and
+    veiled by aerial perspective — far ranges pale and dissolved, near
+    ranges dark and textured, so depth reads at a glance. */
  var mountainMats=[];
- function ridge(width,height,z,rotY,dayCol,duskCol,seedOff){
-  var pts=64,pos=[],idx=[];
-  for(var i=0;i<=pts;i++){
-   var x=-width/2+width*i/pts;
-   var y=height*(.58+.2*Math.sin(i*.21+seedOff)+.11*Math.sin(i*.47+seedOff*2.1)+.05*Math.sin(i*1.1+seedOff));
-   pos.push(x,Math.max(2.2,y),0,x,-3,0);
-   if(i<pts){var a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2);}
-  }
-  var g=new THREE.BufferGeometry();
-  g.setAttribute("position",new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);
-  var m=new THREE.MeshBasicMaterial({color:dayCol,fog:true});
-  mountainMats.push({mat:m,day:new THREE.Color(dayCol),dusk:new THREE.Color(duskCol)});
-  var mesh=new THREE.Mesh(g,m); mesh.position.z=z; mesh.rotation.y=rotY||0;
-  if(rotY)mesh.position.set(z,0,0);
+ var ridgeVert=[
+  "varying vec2 vP;",
+  "void main(){ vP=position.xy;",
+  " gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }"
+ ].join("\n");
+ var ridgeFrag=[
+  "uniform vec3 uCrest; uniform vec3 uBase; uniform vec3 uMist; uniform vec3 uSun;",
+  "uniform float uSeed; uniform float uBaseH; uniform float uAmp;",
+  "uniform float uAerial; uniform float uAlpha; uniform float uSoft;",
+  "uniform float uTex; uniform float uHalfW; uniform float uTime;",
+  "uniform float uSunSide; uniform float uDusk;",
+  "varying vec2 vP;",
+  "float hash(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }",
+  "float noise(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.0-2.0*f);",
+  " return mix(mix(hash(i),hash(i+vec2(1.0,0.0)),f.x),",
+  "            mix(hash(i+vec2(0.0,1.0)),hash(i+vec2(1.0,1.0)),f.x),f.y); }",
+  "float fbm(vec2 p){ float v=0.0,a=0.5;",
+  " for(int i=0;i<4;i++){ v+=a*noise(p); p=p*2.03+vec2(17.3,9.1); a*=0.5; }",
+  " return v; }",
+  "float ridgeH(float x){",
+  " float massif=fbm(vec2(x*0.028+uSeed,uSeed*1.7));",
+  " float peak=1.0-abs(2.0*noise(vec2(x*0.085+uSeed*2.3,uSeed))-1.0);",
+  " float detail=fbm(vec2(x*0.22+uSeed*3.1,uSeed*2.9));",
+  " return uBaseH+uAmp*((massif-0.47)*1.35+(peak-0.62)*1.0+(detail-0.47)*0.55); }",
+  "void main(){",
+  " float x=vP.x; float h=ridgeH(x);",
+  /* mist eats into the crest so the skyline dissolves instead of cutting */
+  " float feather=(fbm(vec2(x*0.09+uSeed*5.0,vP.y*0.09-uTime*0.008))-0.5)*uSoft*0.9;",
+  " float dEdge=h+feather-vP.y;",
+  " float alpha=smoothstep(-uSoft,uSoft,dEdge);",
+  " if(alpha<0.004) discard;",
+  /* sun-facing slope from the profile derivative */
+  " float slope=(ridgeH(x+1.4)-ridgeH(x-1.4))/2.8;",
+  " float sunFace=clamp(0.5+slope*uSunSide*1.7,0.0,1.0);",
+  /* vertical grade: hazy crest, forested body, misted foot */
+  " float below=clamp((h-vP.y)/max(uAmp*2.6,6.0),0.0,1.0);",
+  " vec3 col=mix(uCrest,uBase,smoothstep(0.0,0.72,below));",
+  " col=mix(col,uMist,(1.0-smoothstep(0.0,0.26,below))*0.12);",
+  " float footMist=1.0-smoothstep(-1.5,4.4,vP.y);",
+  " col=mix(col,uMist,footMist*(0.10+0.18*uAerial));",
+  /* drifting mist banks hugging the valleys */
+  " float bank=fbm(vec2(x*0.02+uSeed*4.0+uTime*0.006,vP.y*0.16));",
+  " col=mix(col,uMist,smoothstep(0.62,0.92,bank)*(1.0-smoothstep(1.5,9.5,vP.y))*0.14);",
+  /* gullies and forest grain, stronger on near ranges */
+  " float gully=fbm(vec2(x*0.20+vP.y*0.07+uSeed*7.0,vP.y*0.10));",
+  " float grain=noise(vec2(x*0.80+uSeed*3.0,vP.y*0.30));",
+  " col*=1.0+(gully-0.47)*uTex*0.5+(grain-0.5)*uTex*0.5;",
+  " col*=0.90+0.22*sunFace*(1.0-uAerial*0.55);",
+  /* warm light pooling on lit slopes and along the crest line */
+  " col+=uSun*sunFace*(1.0-smoothstep(0.0,0.45,below))*(0.04+0.09*uDusk);",
+  " col+=uSun*exp(-abs(dEdge)*1.05)*(0.035+0.10*uDusk)*(0.4+0.6*sunFace);",
+  /* aerial perspective: the whole range sinks toward the horizon mist */
+  " col=mix(col,uMist,uAerial);",
+  " alpha*=uAlpha*(1.0-smoothstep(uHalfW*0.80,uHalfW,abs(x)));",
+  " gl_FragColor=vec4(col,alpha); }"
+ ].join("\n");
+ function ridge(width,baseH,amp,dist,rotY,dayCrest,dayBase,duskCrest,duskBase,seedOff,aerial,alpha,soft,tex,order){
+  var planeH=baseH+amp*1.25+9;
+  var geo=new THREE.PlaneGeometry(width,planeH);
+  geo.translate(0,planeH/2-5,0);
+  var uni={
+   uCrest:{value:new THREE.Color(dayCrest)},uBase:{value:new THREE.Color(dayBase)},
+   uMist:{value:new THREE.Color(0xc3cfb6)},uSun:{value:new THREE.Color(0xffe7bd)},
+   uSeed:{value:seedOff},uBaseH:{value:baseH},uAmp:{value:amp},
+   uAerial:{value:aerial},uAlpha:{value:alpha},uSoft:{value:soft},
+   uTex:{value:tex},uHalfW:{value:width/2},uTime:{value:0},
+   uSunSide:{value:1},uDusk:{value:0}
+  };
+  var mat=new THREE.ShaderMaterial({
+   uniforms:uni,vertexShader:ridgeVert,fragmentShader:ridgeFrag,
+   transparent:true,depthWrite:false,fog:false
+  });
+  mountainMats.push({uni:uni,
+   dayCrest:new THREE.Color(dayCrest),duskCrest:new THREE.Color(duskCrest),
+   dayBase:new THREE.Color(dayBase),duskBase:new THREE.Color(duskBase)});
+  var mesh=new THREE.Mesh(geo,mat);
+  mesh.rotation.y=rotY||0;
+  if(rotY)mesh.position.set(dist,0,0); else mesh.position.set(0,0,dist);
+  mesh.renderOrder=order;
   world.add(mesh); return mesh;
  }
- ridge(260,22,-92,0,0x74907e,0x353d5c,1.7);
- ridge(230,16,-72,0,0x52705c,0x2c3350,4.2);
- ridge(210,11,-58,0,0x3a5544,0x232b40,2.6);
- ridge(220,18,-80,Math.PI/2,0x5f7f6a,0x303a58,5.9);
- ridge(200,12,-62,Math.PI/2,0x405e48,0x26304a,3.3);
+ /* back ranges, far to near: paler, taller, softer -> darker, lower, crisper */
+ ridge(340,19.0,8.0,-104,0,0x6f9a8e,0x527d68,0x767b9c,0x555b7c,1.7,.22,.96,.55,.20,-10);
+ ridge(320,14.5,6.8, -88,0,0x5d8a6d,0x40684e,0x62688c,0x454b6e,4.2,.16,.98,.48,.28, -9);
+ ridge(300,10.5,5.6, -71,0,0x49745a,0x2f5540,0x505878,0x363e5c,2.6,.10,1.0,.42,.36, -8);
+ ridge(280, 7.2,4.4, -55,0,0x375e46,0x234231,0x3f4766,0x2a324e,5.9,.05,1.0,.36,.44, -7);
+ ridge(260, 4.6,3.4, -42,0,0x2b4c38,0x1b3527,0x333d59,0x212a42,3.3,.02,1.0,.30,.52, -6);
+ /* west ranges, seen as the visitor drags around the pavilion */
+ ridge(300,16.5,7.4,-92,Math.PI/2,0x67917f,0x4a735c,0x6c7194,0x4d5374,7.4,.19,.97,.52,.24,-10);
+ ridge(280,12.0,6.0,-73,Math.PI/2,0x527d60,0x375c44,0x565e80,0x3d4464,8.8,.12,.99,.45,.32, -9);
+ ridge(260, 8.2,4.8,-57,Math.PI/2,0x40674c,0x294a35,0x454e6e,0x303856,6.1,.06,1.0,.38,.40, -8);
 
  /* forest: instanced trunks + displaced canopy masses, three depth bands */
  var treeSpots=[];
  for(var ti=0;ti<104;ti++){
-  var ang=rnd()*Math.PI*2, rad=rr(38,70);
+  var ang=rnd()*Math.PI*2, rad=rr(45,76);
   var tx=Math.sin(ang)*rad,tz=Math.cos(ang)*rad;
   var viewAng=Math.atan2(tx,tz);
-  if(rad<42&&viewAng>-0.4&&viewAng<1.5)continue; /* keep camera sector clear */
-  treeSpots.push({x:tx,z:tz,s:rr(.5,.95)*(rad>44?1.2:1)});
+  if(viewAng>-0.5&&viewAng<1.6)continue; /* keep the whole camera sector clear of lone trees */
+  treeSpots.push({x:tx,z:tz,s:rr(.55,.9)});
  }
  var trunkMesh=new THREE.InstancedMesh(new THREE.CylinderGeometry(.09,.2,3.4,5,1,true),trunkMat,treeSpots.length);
  treeSpots.forEach(function(t,i){
@@ -1477,22 +1664,25 @@ function initScene(){
   dummy.scale.set(t.s,t.s,t.s);dummy.updateMatrix();trunkMesh.setMatrixAt(i,dummy.matrix);
  });
  world.add(trunkMesh);
- var canopyGeo=new THREE.SphereGeometry(1,8,6);
+ treeSpots.forEach(function(t){for(var br2=0;br2<3;br2++){var ba=rnd()*Math.PI*2;
+  seg("thin",new THREE.Vector3(t.x,2.6*t.s,t.z),new THREE.Vector3(t.x+Math.cos(ba)*1.3*t.s,(3.8+br2*.55)*t.s,t.z+Math.sin(ba)*1.3*t.s),.035*t.s);}});
+ var canopyGeo=new THREE.IcosahedronGeometry(1,2);
  (function(){var p=canopyGeo.attributes.position,v=new THREE.Vector3();
   for(var i=0;i<p.count;i++){v.fromBufferAttribute(p,i);
    var n=1+Math.sin(v.x*5.1)*Math.cos(v.y*4.3+v.z*3.7)*.22;
    p.setXYZ(i,v.x*n,v.y*n*.82,v.z*n);}
   canopyGeo.computeVertexNormals();})();
- var canopyMesh=new THREE.InstancedMesh(canopyGeo,canopyMat,treeSpots.length*3);
+ var canopyMesh=new THREE.InstancedMesh(canopyGeo,canopyMat,treeSpots.length*5);
  var ci=0;
  treeSpots.forEach(function(t){
-  for(var b=0;b<3;b++){
-   dummy.position.set(t.x+rr(-1,1)*t.s,(3.6+b*1.15)*t.s,t.z+rr(-1,1)*t.s);
+  for(var b=0;b<5;b++){
+   var ang2=b/5*Math.PI*2+rnd();
+   dummy.position.set(t.x+Math.cos(ang2)*rr(.2,1.05)*t.s,(3.35+b*.62)*t.s,t.z+Math.sin(ang2)*rr(.2,1.05)*t.s);
    dummy.rotation.set(rnd()*.6,rnd()*3,rnd()*.6);
-   var cs=(1.45-b*.28)*t.s*rr(.85,1.1);
-   dummy.scale.set(cs,cs*.78,cs);dummy.updateMatrix();
+   var cs=(1.08-b*.12)*t.s*rr(.8,1.05);
+   dummy.scale.set(cs*rr(.9,1.25),cs*.58,cs*rr(.85,1.15));dummy.updateMatrix();
    canopyMesh.setMatrixAt(ci,dummy.matrix);
-   tmpColor.setHSL(.31+rnd()*.04,.28+rnd()*.12,.035+rnd()*.05);
+   tmpColor.setHSL(.31+rnd()*.04,.4+rnd()*.14,.09+rnd()*.08);
    canopyMesh.setColorAt(ci,tmpColor);ci++;
   }
  });
@@ -1513,7 +1703,7 @@ function initScene(){
  /* leaf cards: grove crowns, shrubs, grass tufts */
  var leafSpots=[];
  treeSpots.forEach(function(t){
-  for(var i=0;i<4;i++)leafSpots.push({x:t.x+rr(-1.3,1.3)*t.s,y:(3.7+i*.95)*t.s,z:t.z+rr(-1.3,1.3)*t.s,s:rr(2.3,3.5)*t.s});
+  for(var i=0;i<14;i++)leafSpots.push({x:t.x+rr(-1.7,1.7)*t.s,y:(3.1+i*.34)*t.s,z:t.z+rr(-1.7,1.7)*t.s,s:rr(2.6,4.2)*t.s});
  });
  groveCenters.forEach(function(c){
   for(var i=0;i<c[2]*1.3;i++)leafSpots.push({x:c[0]+rr(-3.8,3.8),y:rr(6.5,12.5),z:c[1]+rr(-3.4,3.4),s:rr(1.15,2.3)});
@@ -1568,7 +1758,7 @@ function initScene(){
    "void main(){ vec2 p=vUv*2.0-1.0;",
    " float ripple=sin(p.x*26.0+time*.9)*sin(p.y*34.0-time*.7);",
    " float ripple2=sin((p.x+p.y)*44.0-time*1.3);",
-   " vec3 col=mix(deepColor,skyColor,.38+.3*(1.0-abs(p.y))+ripple*.06);",
+   " vec3 col=mix(deepColor,skyColor,.52+.34*(1.0-abs(p.y))+ripple*.07);",
    " float streak=exp(-pow((p.x-.08)*3.4,2.0))*(.55+.45*ripple2);",
    " col+=glowColor*streak*glowStrength;",
    " float glint=pow(max(0.0,sin(p.x*70.0+ripple*4.0+time*1.6)),24.0);",
@@ -1578,7 +1768,7 @@ function initScene(){
   ].join("\n")
  }));
  pond.rotation.x=-Math.PI/2; pond.rotation.z=.32;
- pond.scale.set(10,4.4,1); pond.position.set(4.2,.015,16.8); pond.renderOrder=2;
+ pond.scale.set(11.5,5,1); pond.position.set(3.6,.02,15.6); pond.renderOrder=2;
  world.add(pond);
  /* pond rim stones + reeds */
  for(var pi=0;pi<44;pi++){
@@ -1846,7 +2036,7 @@ function initScene(){
   var gLan=new THREE.Group();gLan.position.set(sgn*2.75,0,9.55);
   var post=new THREE.Mesh(new THREE.CylinderGeometry(.11,.15,1.05,8),stoneMat);
   post.position.y=.52;post.castShadow=true;gLan.add(post);
-  var chamber=new THREE.Mesh(new THREE.BoxGeometry(.44,.4,.44),lanternMat);
+  var chamber=new THREE.Mesh(new THREE.CylinderGeometry(.2,.24,.38,4),lanternMat);chamber.rotation.y=Math.PI/4;
   chamber.position.y=1.28;gLan.add(chamber);
   var roofL=new THREE.Mesh(new THREE.ConeGeometry(.48,.34,4),stoneMat);
   roofL.position.y=1.65;roofL.rotation.y=Math.PI/4;roofL.castShadow=true;gLan.add(roofL);
@@ -1940,17 +2130,17 @@ function initScene(){
    fillI:.5,rimI:1.1,rimCol:new THREE.Color(0xffd9a8),
    fog:new THREE.Color(0xb4c0ac),fogNear:44,fogFar:168,exposure:1.12,
    skyTop:new THREE.Color(0x749ea6),skyHor:new THREE.Color(0xcfd8c2),skyBot:new THREE.Color(0x2c3a2e),
-   shaft:.85,dust:.85,lantern:.15,interior:4,pool:.5,mist:.1,dusk:0,
-   waterDeep:new THREE.Color(0x18332f),waterSky:new THREE.Color(0xaec6b2),waterGlow:.48,
-   shaftCol:new THREE.Color(0xffdf9f)}),
-  dusk:palette({sunI:.75,sunCol:new THREE.Color(0xff8f4d),sunPos:new THREE.Vector3(-24,7.5,-15),
-   hemiI:.34,hemiSky:new THREE.Color(0x5a6a92),hemiGround:new THREE.Color(0x1e241c),
-   fillI:.16,rimI:1.7,rimCol:new THREE.Color(0xff9a52),
-   fog:new THREE.Color(0x2b2d40),fogNear:34,fogFar:150,exposure:1.07,
-   skyTop:new THREE.Color(0x24334f),skyHor:new THREE.Color(0xc47a52),skyBot:new THREE.Color(0x141a16),
-   shaft:.1,dust:.3,lantern:3,interior:58,pool:.05,mist:.17,dusk:1,
+   shaft:.34,dust:.5,lantern:0,interior:.3,pool:.14,mist:.15,dusk:0,
+   waterDeep:new THREE.Color(0x1d4038),waterSky:new THREE.Color(0xc4d8c2),waterGlow:.62,
+   shaftCol:new THREE.Color(0xfff0c8),woven:new THREE.Color(0xcdbb96),lanternCol:new THREE.Color(0xd8c9a6)}),
+  dusk:palette({sunI:1.2,sunCol:new THREE.Color(0xffa668),sunPos:new THREE.Vector3(-24,7.5,-15),
+   hemiI:.62,hemiSky:new THREE.Color(0x74839f),hemiGround:new THREE.Color(0x1e241c),
+   fillI:.2,rimI:1.2,rimCol:new THREE.Color(0xffa668),
+   fog:new THREE.Color(0x34384a),fogNear:34,fogFar:150,exposure:1.2,
+   skyTop:new THREE.Color(0x2a3a58),skyHor:new THREE.Color(0x96755f),skyBot:new THREE.Color(0x141a16),
+   shaft:.08,dust:.25,lantern:2.4,interior:46,pool:.04,mist:.13,dusk:1,
    waterDeep:new THREE.Color(0x101c26),waterSky:new THREE.Color(0x8a5f4c),waterGlow:.75,
-   shaftCol:new THREE.Color(0xffc98a)})
+   shaftCol:new THREE.Color(0xffc98a),woven:new THREE.Color(0xe2c28e),lanternCol:new THREE.Color(0xe8a558)})
  };
  function clonePal(p){
   var o={};for(var k in p){var v=p[k];
@@ -1958,6 +2148,7 @@ function initScene(){
   return o;
  }
  var cur=clonePal(PAL[mode]||PAL.day),tgt=clonePal(PAL[mode]||PAL.day);
+ var mistTmp=new THREE.Color(),whiteTmp=new THREE.Color(0xffffff);
  window.__silenceScene={setMode:function(m){tgt=clonePal(PAL[m]||PAL.day);needsRender=true;}};
  function applyPalette(p){
   sun.intensity=p.sunI;sun.color.copy(p.sunCol);sun.position.copy(p.sunPos);
@@ -1970,13 +2161,21 @@ function initScene(){
   skyUni.sunDirection.value.copy(p.sunPos).normalize();skyUni.duskFactor.value=p.dusk;
   shaftMat.uniforms.opacity.value=p.shaft;shaftMat2.uniforms.opacity.value=p.shaft*.68;
   shaftMat.uniforms.color.value.copy(p.shaftCol);shaftMat2.uniforms.color.value.copy(p.shaftCol);
-  dustMat.opacity=p.dust;lanternMat.emissiveIntensity=p.lantern;
+  dustMat.opacity=p.dust;lanternMat.emissiveIntensity=p.lantern;if(p.woven)wovenMat.color.copy(p.woven);if(p.lanternCol)lanternMat.color.copy(p.lanternCol);
   interiorA.intensity=p.interior;
   lightPool.material.opacity=p.pool;
-  mistMats.forEach(function(m,i){m.opacity=p.mist*(i===1?.8:1);});
+  mistTmp.copy(p.fog).lerp(p.skyHor,.45);
+  mistMats.forEach(function(m,i){m.opacity=p.mist*(i===1?.8:1);m.color.copy(mistTmp).lerp(whiteTmp,.35);});
   waterUni.deepColor.value.copy(p.waterDeep);waterUni.skyColor.value.copy(p.waterSky);
   waterUni.sunColor.value.copy(p.sunCol);waterUni.glowStrength.value=p.waterGlow;
-  mountainMats.forEach(function(mm){mm.mat.color.copy(mm.day).lerp(mm.dusk,p.dusk);});
+  mountainMats.forEach(function(mm){
+   mm.uni.uCrest.value.lerpColors(mm.dayCrest,mm.duskCrest,p.dusk);
+   mm.uni.uBase.value.lerpColors(mm.dayBase,mm.duskBase,p.dusk);
+   mm.uni.uMist.value.copy(mistTmp);
+   mm.uni.uSun.value.copy(p.sunCol);
+   mm.uni.uSunSide.value=1-2*p.dusk;
+   mm.uni.uDusk.value=p.dusk;
+  });
  }
  function lerpPalette(f){
   for(var k in cur){var a=cur[k],b=tgt[k];
@@ -1990,13 +2189,16 @@ function initScene(){
  var thetaUser=.46,phiUser=1.5,theta=thetaUser,phi=phiUser;
  var dragging=false,lx=0,ly=0,lastTouch=-9999,parX=0,parY=0,parTX=0,parTY=0;
  var distBase=29.5,targetPos=new THREE.Vector3(-2.6,2.5,0);
+ var dragSX=0,dragSY=0;
  canvas.addEventListener("pointerdown",function(e){
-  dragging=true;lx=e.clientX;ly=e.clientY;
+  dragging=true;lx=e.clientX;ly=e.clientY;dragSX=e.clientX;dragSY=e.clientY;
   try{canvas.setPointerCapture(e.pointerId);}catch(err){}
   canvas.style.cursor="grabbing";
  });
  canvas.addEventListener("pointermove",function(e){
   if(dragging){
+   if(e.pointerType==="touch"&&Math.abs(e.clientY-dragSY)>Math.abs(e.clientX-dragSX)+6&&Math.abs(e.clientY-dragSY)>10){
+    dragging=false;try{canvas.releasePointerCapture(e.pointerId);}catch(err){}return;}
    thetaUser-=(e.clientX-lx)*.0042;phiUser-=(e.clientY-ly)*.0026;
    thetaUser=Math.max(-.12,Math.min(1.15,thetaUser));
    phiUser=Math.max(1.16,Math.min(1.535,phiUser));
@@ -2020,7 +2222,7 @@ function initScene(){
  }
  window.addEventListener("resize",resize);resize();
 
- var clock=new THREE.Clock(),elapsed=0,frameCount=0,frameAcc=0,lastFrameNow=performance.now();
+ var clock={_t:performance.now(),getDelta:function(){var n=performance.now(),d=(n-this._t)/1000;this._t=n;return d;}},elapsed=0,frameCount=0,frameAcc=0,lastFrameNow=performance.now();
  function frame(){
   requestAnimationFrame(frame);
   if(route.page!=="home"||window.scrollY>window.innerHeight*1.15){
@@ -2044,6 +2246,7 @@ function initScene(){
   camera.lookAt(targetPos.x,targetPos.y+.35,targetPos.z);
   /* living details */
   waterUni.time.value=elapsed;
+  if(!reduced)mountainMats.forEach(function(mm){mm.uni.uTime.value=elapsed;});
   shaftMat.uniforms.time.value=elapsed;shaftMat2.uniforms.time.value=elapsed;
   if(!reduced&&!weakMode){
    var posAttr=dustGeo.attributes.position;
