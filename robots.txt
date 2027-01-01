@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dihoc.github.io/akasa-minh-silence/sitemap.xml
